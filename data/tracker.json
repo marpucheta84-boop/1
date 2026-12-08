@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:19:03.285Z",
+  "updated": "2026-12-08T13:28:00.552Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -1871,9 +1871,9 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1830,
+        "stars": 1829,
         "forks": 115,
-        "openIssues": 58,
+        "openIssues": 57,
         "createdAt": "2026-11-21T08:08:39Z",
         "pushedAt": "2026-11-25T13:47:56Z",
         "commits7d": 0,
@@ -2651,8 +2651,8 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-07T08:53:56Z",
-        "commits7d": 25,
+        "pushedAt": "2026-12-08T11:14:40Z",
+        "commits7d": 26,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -3574,8 +3574,8 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 179,
-        "pushedAt": "2026-12-08T01:54:34Z"
+        "stars": 181,
+        "pushedAt": "2026-12-08T13:27:18Z"
       }
     },
     {
@@ -3852,9 +3852,9 @@
       "name": "MiniVI",
       "description": "MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows. Clean-room source-only repository (GPL-3.0-or-later).",
       "language": "Rust",
-      "stars": 86,
+      "stars": 91,
       "createdAt": "2026-11-26T15:13:55Z",
-      "pushedAt": "2026-12-08T08:09:49Z",
+      "pushedAt": "2026-12-08T13:25:59Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -11330,14 +11330,62 @@
       "pushedAt": "2026-12-07T08:28:47Z"
     },
     {
+      "repo": "InsideExploit/UhmMenu",
+      "reason": "thin (substance 2)",
+      "auto": true,
+      "seenAt": "2026-12-08",
+      "pushedAt": "2026-12-08T13:26:59Z"
+    },
+    {
+      "repo": "wisky3107/awesome-gta-vi-localize",
+      "reason": "thin (substance 29)",
+      "auto": true,
+      "seenAt": "2026-12-08",
+      "pushedAt": "2026-12-08T12:30:33Z"
+    },
+    {
+      "repo": "DekompileDisDih/larp-xmem",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-08",
+      "pushedAt": "2026-12-08T05:43:49Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-08",
       "pushedAt": "2026-12-06T23:10:27Z"
+    },
+    {
+      "repo": "gitlab.com/rajkumarsaini/samsung/gta9p",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-08",
+      "pushedAt": "2026-12-08T11:32:57.926Z"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted Vaximous/Victory-Blueyes (possible effort, substance 53)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted mavis140/mavis-9070xt (possible effort, substance 56)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted alonesch/ViceTrack (tool, substance 42)."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "new",
+      "text": "Scout spotted ajeuphoria/gta6-review-sentiment (possible effort, substance 37)."
+    },
     {
       "date": "2026-12-08",
       "kind": "new",
@@ -11411,12 +11459,7 @@
     {
       "date": "2026-12-08",
       "kind": "new",
-      "text": "Scout spotted So-AFK-So/AFK-VI (possible effort, substance 67)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
-      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 77)."
+      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 80)."
     },
     {
       "date": "2026-12-08",
@@ -11461,7 +11504,7 @@
     {
       "date": "2026-12-08",
       "kind": "new",
-      "text": "Scout spotted caiocpl/victory-low-end (possible effort, substance 71)."
+      "text": "Scout spotted caiocpl/victory-low-end (possible effort, substance 70)."
     },
     {
       "date": "2026-12-08",
@@ -11481,12 +11524,12 @@
     {
       "date": "2026-12-08",
       "kind": "new",
-      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77)."
+      "text": "Scout spotted elgatosr330/gta6-scarlett-research (possible effort, substance 91)."
     },
     {
       "date": "2026-12-08",
       "kind": "new",
-      "text": "Scout spotted elgatosr330/gta6-scarlett-research (possible effort, substance 91)."
+      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77)."
     },
     {
       "date": "2026-12-08",
@@ -11601,11 +11644,6 @@
     {
       "date": "2026-12-08",
       "kind": "new",
-      "text": "Scout spotted Sc4rosAlt/HalyardPublic (possible effort, substance 80)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
       "text": "Scout spotted niansi12580/kestrel-next (possible effort, substance 90)."
     },
     {
@@ -11687,16 +11725,6 @@
       "date": "2026-12-08",
       "kind": "new",
       "text": "Scout spotted b1tninja/gta6 (tool, substance 37)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
-      "text": "Scout spotted letilav0/VISE (possible effort, substance 77)."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "new",
-      "text": "Scout spotted lobomfz/VIctory-xmem (possible effort, substance 83)."
     },
     {
       "date": "2026-12-08",
@@ -11924,12 +11952,19 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-08T10:19:03.285Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 159 new candidates, 0 flagged, 5 errors.",
-    "lastDmcaCheck": "2026-12-08T10:19:03.285Z",
+    "lastRun": "2026-12-08T13:28:00.552Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 155 new candidates, 0 flagged, 2 errors.",
+    "lastDmcaCheck": "2026-12-08T13:28:00.552Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "Leaks point to a USD 40 standalone GTA 6 Online launching May 1, 2027",
+      "outlet": "eGamers.io",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWE85UmRDcUh3dVhuVUg1YVJ0REYyZkNvamZQUmtHczFkUWdrdlVTRGhGQjdBVVhPdWk0T0pwd0kwdnh0VHMwWEk3WElpTlJ3eHVKRFRiVGJQNVhaYnctdXRqYVR3Q18tR3FrUnIyWjJLRWVsMGpnT3pNVG8tQTFYOEpsa0JIdUxBQi1rblhueVFvdw?oc=5",
+      "date": "2026-12-08T07:30:30.000Z",
+      "via": "Google News"
+    },
     {
       "title": "'GTA 6' on PC update: What we know about when it releases",
       "outlet": "Mashable",
@@ -12132,13 +12167,6 @@
       "link": "https://www.msn.com/en-us/news/other/gta-6-physical-map-now-available-through-rockstars-official-store-how-much-is-it/ar-AA2j1C8w",
       "date": "2026-12-07T01:01:02.000Z",
       "via": "Bing News"
-    },
-    {
-      "title": "Unofficial GTA 6 PC Port is Making Big Progress Again",
-      "outlet": "OpenCritic",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNkg1a2pmRXNzdVNCOG96a2MtSXVod3NUVmJybE93bjk0SVJiZlBjc0lMT0JrNW02WXYzeXB2UXdoVVhIbzVlVEs1N1VTblYtSUVKb2RLWi15Nm8yem42VFlFOGh1elNuMmtYdi1zLXZJaU5DQ0wtSVViRDNkSHRDclNFOXdjYWt6WTk2c2RkVFM?oc=5",
-      "date": "2026-12-06T23:35:11.000Z",
-      "via": "Google News"
     }
   ],
   "dmca": [
