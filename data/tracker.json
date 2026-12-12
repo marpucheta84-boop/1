@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:42:31.679Z",
+  "updated": "2026-12-12T10:29:09.997Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -3139,8 +3139,8 @@
         "forks": 2,
         "openIssues": 1,
         "createdAt": "2026-11-23T02:45:46Z",
-        "pushedAt": "2026-11-26T22:55:43Z",
-        "commits7d": 0,
+        "pushedAt": "2026-12-12T08:46:40Z",
+        "commits7d": 16,
         "archived": false,
         "missing": false
       },
@@ -3646,8 +3646,8 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1171,
-        "pushedAt": "2026-12-11T11:21:26Z"
+        "stars": 1173,
+        "pushedAt": "2026-12-12T09:08:04Z"
       }
     },
     {
@@ -3777,7 +3777,7 @@
       "name": "LNX-victory",
       "description": "Xbox Series X|S compatibility layer for Windows PCs, tuned for 8 GB NVIDIA cards. No game files.",
       "language": "Rust",
-      "stars": 25,
+      "stars": 26,
       "createdAt": "2026-11-24T21:56:08Z",
       "pushedAt": "2026-12-11T18:11:10Z",
       "defaultBranch": "main",
@@ -3852,9 +3852,9 @@
       "name": "MiniVI",
       "description": "MiniXS (formerly MiniVI): minimal-footprint (lowest VRAM & RAM) NVIDIA & AMD Xbox Series / GDK Direct3D 12 compatibility runtime for Windows. Clean-room source-only repository (GPL-3.0-or-later).",
       "language": "Rust",
-      "stars": 401,
+      "stars": 403,
       "createdAt": "2026-11-26T15:13:55Z",
-      "pushedAt": "2026-12-11T16:34:44Z",
+      "pushedAt": "2026-12-12T10:22:26Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -3927,7 +3927,7 @@
       "name": "vesper",
       "description": "AMD Radeon (RDNA 2+) Windows x64 DirectX 12 compatibility and renderer-porting runtime for Xbox Series titles. Native 1440p + FSR 4.1.",
       "language": "Rust",
-      "stars": 178,
+      "stars": 177,
       "createdAt": "2026-11-27T22:14:32Z",
       "pushedAt": "2026-12-05T07:54:26Z",
       "defaultBranch": "main",
@@ -4432,7 +4432,7 @@
       "name": "VictoryX",
       "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.",
       "language": "HLSL",
-      "stars": 17,
+      "stars": 18,
       "createdAt": "2026-12-03T01:14:34Z",
       "pushedAt": "2026-12-11T09:44:28Z",
       "defaultBranch": "main",
@@ -9066,13 +9066,6 @@
       "pushedAt": "2026-11-30T04:59:02.983Z"
     },
     {
-      "repo": "bybixi/win-wireless-battery-tray",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-11-30",
-      "pushedAt": "2026-11-30T08:39:31Z"
-    },
-    {
       "repo": "electiveDev/gta6-recomp-news",
       "reason": "thin (substance 22)",
       "auto": true,
@@ -12153,6 +12146,62 @@
       "pushedAt": "2026-12-12T07:42:28Z"
     },
     {
+      "repo": "1ilence/lasvegas-launcher",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T10:26:38Z"
+    },
+    {
+      "repo": "bybixi/win-wireless-battery-tray",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T09:06:59Z"
+    },
+    {
+      "repo": "leonchik27182-lgtm/KefirLauncher",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T08:36:42Z"
+    },
+    {
+      "repo": "Viannh/Lucia-Bust-Fit",
+      "reason": "thin (substance 11)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T07:50:08Z"
+    },
+    {
+      "repo": "dazacode/keystone",
+      "reason": "thin (substance 8)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T08:06:05Z"
+    },
+    {
+      "repo": "hasoonai734-oss/future-magic-deck-source",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T09:57:31Z"
+    },
+    {
+      "repo": "c4k3ss/GTA-VI-Spotify-Radio",
+      "reason": "thin (substance 31)",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2026-12-12T10:23:11Z"
+    },
+    {
+      "repo": "integralfx/MemTestHelper",
+      "reason": "no real README",
+      "auto": true,
+      "seenAt": "2026-12-12",
+      "pushedAt": "2024-06-07T00:30:10Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -12161,11 +12210,6 @@
     }
   ],
   "changes": [
-    {
-      "date": "2026-12-12",
-      "kind": "new",
-      "text": "Scout spotted kaazyxx/yasmani-menu (possible effort, substance 56)."
-    },
     {
       "date": "2026-12-12",
       "kind": "new",
@@ -12404,7 +12448,7 @@
     {
       "date": "2026-12-12",
       "kind": "new",
-      "text": "Scout spotted whyujjwal/macbox-gdk (possible effort, substance 77)."
+      "text": "Scout spotted whyujjwal/macbox-gdk (possible effort, substance 75)."
     },
     {
       "date": "2026-12-12",
@@ -12520,6 +12564,11 @@
       "date": "2026-12-12",
       "kind": "new",
       "text": "Scout spotted larpalpatin/LarpCeption (possible effort, substance 90)."
+    },
+    {
+      "date": "2026-12-12",
+      "kind": "new",
+      "text": "Scout spotted CheatoOfficial/pascalvodka (possible effort, substance 83)."
     },
     {
       "date": "2026-12-12",
@@ -12779,9 +12828,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-12T07:42:31.679Z",
-    "lastSummary": "17 refreshed, 1 READMEs changed, 168 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-12T07:42:31.679Z",
+    "lastRun": "2026-12-12T10:29:09.997Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 166 new candidates, 0 flagged, 1 errors.",
+    "lastDmcaCheck": "2026-12-12T10:29:09.997Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
@@ -12822,8 +12871,8 @@
     },
     {
       "title": "GTA 6 Modders on PC Have Added a Fully Functioning iPhone to the Game",
-      "outlet": "Yahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcEgwQkxBdjdKVl81eGdjTzdYNEpDUS1NWDltelo2OUJlUFVLcWF4eUIyd09MUVA4QTFidHZiVmFvZ1A0ZlpWUzE3bDZVbVgtc19KaHUxZUp4WjlLYlc1ZUpKcWhzOFAyT0NMS05XZ3VpUGkxY1pEcy1sdjlhcnRoOWNB?oc=5",
+      "outlet": "Gadget Review",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVNKN0pUZzFacWc5QTFHY0FKT20wZWZGZlZxM1p4RGRKN2JIc2ZIekxxZEQtOVBVdEc2dGlwb0puMkdSXzM5a3p2MHd4VkxxcUE4bzh1SUZ2ZmVJMGdnTHlzT1B1eVRRYUFiMUVvV0I1X05ETlNhSUFpV3VKSkt3eEpqZnk4ZW4xRlQxdTdRS1JjajJfN0ZvemJoenBEZ3c?oc=5",
       "date": "2026-12-11T18:30:05.000Z",
       "via": "Google News"
     },
@@ -12864,9 +12913,16 @@
     },
     {
       "title": "GTA 6 PC Port Not Yet Completed: Developers \"Forced to Halt\" by Claude AI – Company Usage Quota Exhausted & $600,000 Lawsuit Claim Faced",
-      "outlet": "36氪",
+      "outlet": "36Kr",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GRk5GczdHcGNXQjc3X2NYcnNuVWVLbllJY1dFUnZDRVhkUl9ZQzR4NktJcmVVcVpXUXpNTjd1TjM5T2ZBZk9oUjktQTloY1A3WDJJ?oc=5",
       "date": "2026-12-11T10:53:06.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Rockstar Games says GTA 6 leaks were emotionally invasive and difficult to handle",
+      "outlet": "Tech Edition",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdjRTQjJlTDhlMXNySXhXc19odm9Ka25aYjBwaW9HdkRnQ2pQZ0pVd0Y5WXg1ei1FdXZxbUVWWWNHLWRBd1J5eFN1R1JlXzRFa0s4YnBya21QNmk5cDZ2cDJkREV5bzQyakxwWlNORUtFcU5XTi1zeHl4OGFyUnI0WE50Y1BkMng0bEZlTFVhMExoalVuTExOOXk5M3pndUtHZ0JzQW1YRlg?oc=5",
+      "date": "2026-12-11T09:19:56.000Z",
       "via": "Google News"
     },
     {
@@ -12986,13 +13042,6 @@
       "outlet": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdHN0NzNheXRkMHJncUdkUnJ2a05pXzdZMEVzcVR5ZEV2d1VHTi1TT1MzWVQtZWhVWWg4SVV6S1FTMTVRU0hnQ2hJdXZrMTVZU3FMZjViazdpYkUyT3NzZXNsWEQ4eEQtcHZEbVZCcl9FNllEdlhfNFh1ZXNKT05aYy1qWWl5WXVMU29GaEJSYVJDdEVvVndNd0VodlZTTGxBOVl5ZE9DRmE1azZYbDE4?oc=5",
       "date": "2026-12-10T17:52:52.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
-      "outlet": "Huntress",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
-      "date": "2026-12-10T17:48:15.000Z",
       "via": "Google News"
     }
   ],
