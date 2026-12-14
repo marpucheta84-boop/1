@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:32:57.561Z",
+  "updated": "2026-12-14T22:15:39.291Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -1871,7 +1871,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1815,
+        "stars": 1814,
         "forks": 116,
         "openIssues": 54,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -2592,7 +2592,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 103,
+        "stars": 104,
         "forks": 14,
         "openIssues": 2,
         "createdAt": "2026-11-19T20:32:01Z",
@@ -3555,7 +3555,7 @@
       "desc": "Python RPF9 toolkit: rebuilds archive entries from verified payloads, decodes audio and the script schema.",
       "stats": {
         "stars": 31,
-        "pushedAt": "2026-12-14T19:04:52Z"
+        "pushedAt": "2026-12-14T21:53:54Z"
       }
     },
     {
@@ -3646,7 +3646,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1207,
+        "stars": 1209,
         "pushedAt": "2026-12-13T14:56:46Z"
       }
     },
@@ -3697,7 +3697,7 @@
       "desc": "RPF9 format notes, catalogues and tooling.",
       "stats": {
         "stars": 13,
-        "pushedAt": "2026-12-07T15:19:48Z"
+        "pushedAt": "2026-12-14T20:51:59Z"
       }
     },
     {
@@ -3766,7 +3766,7 @@
       "kind": "Archive explorer",
       "desc": "OpenIV-style desktop explorer for the RPF9 archives of your own install; views models and catalogs data.",
       "stats": {
-        "stars": 91,
+        "stars": 93,
         "pushedAt": "2026-12-05T14:34:08Z"
       }
     }
@@ -3777,7 +3777,7 @@
       "name": "LNX-victory",
       "description": "Xbox Series X|S compatibility layer for Windows PCs, tuned for 8 GB NVIDIA cards. No game files.",
       "language": "Rust",
-      "stars": 28,
+      "stars": 29,
       "createdAt": "2026-11-24T21:56:08Z",
       "pushedAt": "2026-12-14T06:13:59Z",
       "defaultBranch": "main",
@@ -4432,7 +4432,7 @@
       "name": "VictoryX",
       "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.",
       "language": "HLSL",
-      "stars": 44,
+      "stars": 45,
       "createdAt": "2026-12-03T01:14:34Z",
       "pushedAt": "2026-12-14T18:17:06Z",
       "defaultBranch": "main",
@@ -6479,13 +6479,6 @@
       "auto": true,
       "seenAt": "2026-11-23",
       "pushedAt": "2026-11-23T15:55:45Z"
-    },
-    {
-      "repo": "ian-cowley/Glacier.Inkling2",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-11-23",
-      "pushedAt": "2026-11-23T13:55:58Z"
     },
     {
       "repo": "SulphurS16/Regaliant",
@@ -12696,6 +12689,34 @@
       "pushedAt": "2026-12-14T17:53:53Z"
     },
     {
+      "repo": "adriencrd/BHAAAA-launcher",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-14",
+      "pushedAt": "2026-12-14T20:55:41Z"
+    },
+    {
+      "repo": "AntiDajjal/gta6-kids-edition",
+      "reason": "thin (substance 18)",
+      "auto": true,
+      "seenAt": "2026-12-14",
+      "pushedAt": "2026-12-14T21:34:16Z"
+    },
+    {
+      "repo": "collinbarlage/gta6benchmark",
+      "reason": "thin (substance 29)",
+      "auto": true,
+      "seenAt": "2026-12-14",
+      "pushedAt": "2026-12-14T21:10:27Z"
+    },
+    {
+      "repo": "ian-cowley/Glacier.Inkling2",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-14",
+      "pushedAt": "2026-12-14T21:24:07Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -12704,6 +12725,16 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-14",
+      "kind": "new",
+      "text": "Scout spotted cbw2580147369-commits/victory-arc-b580 (possible effort, substance 57)."
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "new",
+      "text": "Scout spotted janderjann/larp-Maxx (possible effort, substance 81)."
+    },
     {
       "date": "2026-12-14",
       "kind": "new",
@@ -12718,11 +12749,6 @@
       "date": "2026-12-14",
       "kind": "new",
       "text": "Scout spotted Elgeryy1/ocaso (possible effort, substance 50)."
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "new",
-      "text": "Scout spotted unluckiestly/larp-amd-mix (possible effort, substance 90)."
     },
     {
       "date": "2026-12-14",
@@ -12767,6 +12793,11 @@
     {
       "date": "2026-12-14",
       "kind": "new",
+      "text": "Scout spotted Alekesiii/JLVI (possible effort, substance 66)."
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "new",
       "text": "Scout spotted ReZOnGithub/VIctory-lap (possible effort, substance 90)."
     },
     {
@@ -12777,7 +12808,7 @@
     {
       "date": "2026-12-14",
       "kind": "new",
-      "text": "Scout spotted Americas-Launcher/AmericasLauncher (possible effort, substance 66)."
+      "text": "Scout spotted Americas-Launcher/AmericasLauncher (possible effort, substance 64)."
     },
     {
       "date": "2026-12-14",
@@ -12827,6 +12858,11 @@
     {
       "date": "2026-12-14",
       "kind": "new",
+      "text": "Scout spotted Computer-genius1/GTA-VI-iPad-Edition-Unofficial-Project (possible effort, substance 90)."
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "new",
       "text": "Scout spotted hexcess/hexcess (possible effort, substance 52)."
     },
     {
@@ -12837,22 +12873,17 @@
     {
       "date": "2026-12-14",
       "kind": "new",
+      "text": "Scout spotted viper-community/viper (possible effort, substance 75)."
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "new",
       "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77)."
     },
     {
       "date": "2026-12-14",
       "kind": "new",
       "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "new",
-      "text": "Scout spotted Computer-genius1/GTA-VI-iPad-Edition-Unofficial-Project (possible effort, substance 90)."
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "new",
-      "text": "Scout spotted viper-community/viper (possible effort, substance 75)."
     },
     {
       "date": "2026-12-14",
@@ -12952,16 +12983,6 @@
     {
       "date": "2026-12-14",
       "kind": "new",
-      "text": "Scout spotted DamiMV3/Project-Nyxaris (possible effort, substance 68)."
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "new",
-      "text": "Scout spotted whyujjwal/macbox-gdk (possible effort, substance 75)."
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "new",
       "text": "Scout spotted spacexjr/Netherite (possible effort, substance 80)."
     },
     {
@@ -13012,7 +13033,7 @@
     {
       "date": "2026-12-14",
       "kind": "new",
-      "text": "Scout spotted dhannyell/chomp (tool, substance 66)."
+      "text": "Scout spotted dhannyell/chomp (tool, substance 64)."
     },
     {
       "date": "2026-12-14",
@@ -13062,7 +13083,7 @@
     {
       "date": "2026-12-14",
       "kind": "new",
-      "text": "Scout spotted Slaktarn700/SlaktarnVI (possible effort, substance 62)."
+      "text": "Scout spotted Slaktarn700/SlaktarnVI (possible effort, substance 60)."
     },
     {
       "date": "2026-12-14",
@@ -13338,12 +13359,33 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-14T19:32:57.561Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 174 new candidates, 0 flagged, 1 errors.",
-    "lastDmcaCheck": "2026-12-14T19:32:57.561Z",
+    "lastRun": "2026-12-14T22:15:39.291Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 174 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-14T22:15:39.291Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 Online: Report Says Multiplayer Won't Arrive Before Summer 2027",
+      "outlet": "DLCompare.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTThDbDE4U2pFYjI1T3B0NG9oRE03Sk5FdTZ2NHlXbDdpcG4yTU1fVW50LUJVVE1sNUJ2SWpOUVRsRUMyWmczdzVING5mM0NwTmdKekRTNXd4V3U5RWhkYTJKVUdtMjJNTHRvZmh0ZXp6Q1NUcXJZY0tvMzNZeDhlWDV0aDBhYnV5b3MyTm9CQV9vQVVvR2lpeGJ5MjlPa05FTU1mVnNJMncyUQ?oc=5",
+      "date": "2026-12-14T21:45:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Take-Two Interactive Software loses 9% amid mixed views on GTA VI monetization (TTWO)",
+      "outlet": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTi1VU1dZLWRDNmhhZWVoS2NfeHZvUVFKUnRFNFdBVHItTDJ2QVpZTWpvazc1YzJRVXVzTWJHR2FFNGxnY004cVdzNnpwM1lnWlhIY3hKbFpkZXllVmJNa1gxTzlEbzhha3B5SVhDWDNrS3YwNmJhNmNDMWdHc3FqVUwzR1JNMzhEcVJHVVVOekZWTllIdzFjTXVaamx3QnV4STJRTE5FQWdzQTk2VkxHcTVZWlpUU0VfWmcxZFBKZ20?oc=5",
+      "date": "2026-12-14T21:21:03.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 players are modding Jason and Lucia’s body but could risk bans",
+      "outlet": "Dexerto",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTnFGOF9rX1RBTElEMDJqcGFNVUFSTFBxLWpHbENzVGgzM0hxalRWVWQtMU01Skx2VzVzTldVWFlLbUEwa2otRzdCUXNiZERtdGNtcjdnZl9sRGNNZGJKOE5XR3N0Z1B3WnpBejBDY08wZGdWYUdGRzBySE1SWWRVbDJhUzUtcEk3RFJFMng4cU8zV0oweThRNDVTb3hyQS1lUFlpLTZqYw?oc=5",
+      "date": "2026-12-14T19:51:42.000Z",
+      "via": "Google News"
+    },
     {
       "title": "Exclusive chat with a gamer who has spent 50+ hours in an unofficial GTA VI PC port",
       "outlet": "TweakTown",
@@ -13370,13 +13412,6 @@
       "outlet": "MLQ.ai",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOFdaSW5rQmk2ajNuVml2MHpDcThqSWF5OFhGOVJjQWhvMVFHd2pQWWl1b2xYcGRISXVONW5JemM4bVVFQmhheUdxTE5zejV3R0lPVVBpVUMzVW81QlZJTnFZZUUxMHZBLUpwRHRjd0JINFN1UVBMR2dQeXN4UXlDc1dzdw?oc=5",
       "date": "2026-12-14T18:37:38.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 players are modding Jason and Lucia’s body but could risk bans",
-      "outlet": "Dexerto",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTnFGOF9rX1RBTElEMDJqcGFNVUFSTFBxLWpHbENzVGgzM0hxalRWVWQtMU01Skx2VzVzTldVWFlLbUEwa2otRzdCUXNiZERtdGNtcjdnZl9sRGNNZGJKOE5XR3N0Z1B3WnpBejBDY08wZGdWYUdGRzBySE1SWWRVbDJhUzUtcEk3RFJFMng4cU8zV0oweThRNDVTb3hyQS1lUFlpLTZqYw?oc=5",
-      "date": "2026-12-14T18:16:58.000Z",
       "via": "Google News"
     },
     {
@@ -13466,7 +13501,7 @@
     {
       "title": "First players finish GTA 6 on PC ahead of its release — but have to switch between builds",
       "outlet": "Mezha",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MM0RNRzlsZjJpeGZJWERkZHJBaTFJa2FtX1JUbUl5c0xQWGYxSzBEWlBXRzJLcF81TTk4Tkg2cjd6cnNhQmRnc1hBRXJib21YQndmTzRiLVNFcG1KaEwxcDNOSThHQTl4VUlSYmJIS0lrZ9IBckFVX3lxTE5MM0RNRzlsZjJpeGZJWERkZHJBaTFJa2FtX1JUbUl5c0xQWGYxSzBEWlBXRzJLcF81TTk4Tkg2cjd6cnNhQmRnc1hBRXJib21YQndmTzRiLVNFcG1KaEwxcDNOSThHQTl4VUlSYmJIS0lrZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rU2VRTXh3VkdRZi1DWnZfc0tUNjhWcGJaMmo5ZmpveWhnNTdDTVVhdmNhdkh2RTJBT2FlRm9iREc0dVRrUzR4VjdZd1Jsb2ZCSUNhNlV1WDl2Q3pFQ2N3VlljT0RjeGFmaVNKbdIBckFVX3lxTE5MM0RNRzlsZjJpeGZJWERkZHJBaTFJa2FtX1JUbUl5c0xQWGYxSzBEWlBXRzJLcF81TTk4Tkg2cjd6cnNhQmRnc1hBRXJib21YQndmTzRiLVNFcG1KaEwxcDNOSThHQTl4VUlSYmJIS0lrZw?oc=5",
       "date": "2026-12-14T13:33:00.000Z",
       "via": "Google News"
     },
@@ -13522,8 +13557,15 @@
     {
       "title": "Modder builds functioning PS2 emulator inside GTA 6's in-game console",
       "outlet": "Tom's Hardware on MSN",
-      "link": "https://www.msn.com/en-us/news/other/modder-builds-functioning-ps2-emulator-inside-gta-6s-in-game-console/ar-AA2jx7rd",
+      "link": "https://www.msn.com/en-us/gaming/playstation/modder-builds-functioning-ps2-emulator-inside-gta-6-s-in-game-console/ar-AA2jx7rd",
       "date": "2026-12-14T08:55:07.000Z",
+      "via": "Bing News"
+    },
+    {
+      "title": "Vice City Stories runs on GTA 6's in-game console with custom PS2 emulator",
+      "outlet": "TweakTown",
+      "link": "https://www.tweaktown.com/news/115269/vice-city-stories-runs-on-gta-6s-in-game-console-with-custom-ps2-emulator/index.html",
+      "date": "2026-12-14T06:38:00.000Z",
       "via": "Bing News"
     },
     {
@@ -13531,27 +13573,6 @@
       "outlet": "news.lavx.hu",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVGJyM3VDbHIzeDR3OC14Unk0OFdzblVDYWxnQzhXa2Q2aHFIQUFHd2hzTGxmVnQ2SUFReExHN0tWWUlyVHBLcVV0azR4MTRGSzFDMUxXZ1pva1UxWU9ZTjNEWEh6bXloU1poYW9CNHFZT1hWanNNT2tYRlpZQzROLUpBeXNtYmVWeVA0eW1Xd01lTFlDbTlqVTkwMGFzdG9tc0owcg?oc=5",
       "date": "2026-12-14T04:32:20.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 on PC: unofficial Xbox port now runs on Windows",
-      "outlet": "KarloBag.eu",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ1Y0UlNKOGVzUmlKTWExY3FiNTdsUE5hTjJTSTRBdVhyODZUQnNzcWNlVVdHSjI5Z2NoU1FBQVJyV3dxdkZITUZvZmxQZVRQQ3dtektVUlNuM0wzaWpnQlZiSWdpVDB0MHJZYi1FU2JNeVEteDdDNVVTNENMWHRnN2JTUmFxT256OWlXVWN5NG41OFpfSjF0cmpkNG9BbFcza3RTbGU1MHBqemlUcFNzZktYbFF6RXN2Z08wZlZB?oc=5",
-      "date": "2026-12-14T02:15:06.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Fans finish GTA 6 campaign on PC with leaked Xbox build",
-      "outlet": "TechTimes Vietnam",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSTJmVjh2VDhHOENJb25sMnV5em0tM2xtcGxlXzZOUlo1d01sTXBvZUJwMFc0ZEdUUldFN0premxvVEQ2czQ4S1RuaWZIRWlNQmxqQzEycDNieERlcm1lN2xZQWx0YTRoZGRWM2QxTWp4YlRoTFZ6S2pwUjdIVTZWM09oTXh3dGJJUjJVaW5qVmdNbEk4Z2tiSkRnWWFrR0k?oc=5",
-      "date": "2026-12-14T02:13:02.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Players return to GTA 5, with GTA 6 Online and PC port release date uncertain",
-      "outlet": "Notebookcheck",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcm5VSzlON3ZBazhmWkcyeVl4TnRjcnpSTFlYMWpOSnQtMnpSaVlxU2N2TU9BZVN6a3pkMmEySEdyRzduT1VfYUVVMm9JTlJHaEdraWpWaVI4X3VYamZWSlVCdHNGTlJuTUtvczh6SnFybjF4QkhmUmZWUEN1ZEpHVXFvMDlQYkR3TEZhWkItMmU5bktzdEhzdlF3eFY5OVgzcjFVNFE0SmpFZDRsNDctWER6SGUyMUNtbktGczRn?oc=5",
-      "date": "2026-12-14T01:47:00.000Z",
       "via": "Google News"
     }
   ],
