@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:00:36.963Z",
+  "updated": "2026-12-16T09:57:28.070Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -1875,7 +1875,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1815,
+        "stars": 1814,
         "forks": 116,
         "openIssues": 54,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -3559,7 +3559,7 @@
       "desc": "Python RPF9 toolkit: rebuilds archive entries from verified payloads, decodes audio and the script schema.",
       "stats": {
         "stars": 31,
-        "pushedAt": "2026-12-16T06:58:13Z"
+        "pushedAt": "2026-12-16T09:49:02Z"
       }
     },
     {
@@ -3650,7 +3650,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1222,
+        "stars": 1223,
         "pushedAt": "2026-12-13T14:56:46Z"
       }
     },
@@ -12848,16 +12848,6 @@
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted LuiSxMendoza/GTA-VI-PORT-DX12 (possible effort, substance 64)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "new",
-      "text": "Scout spotted Sumo1433/SumoNoir-Achievements (tool, substance 38)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "new",
       "text": "Scout spotted NotHGM/save-garage (possible effort, substance 42)."
     },
     {
@@ -12893,17 +12883,17 @@
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted unluckiestly/larp-amd-mix (possible effort, substance 90)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "new",
       "text": "Scout spotted BeNulster/tahiti (possible effort, substance 54)."
     },
     {
       "date": "2026-12-16",
       "kind": "new",
       "text": "Scout spotted GenryTheFox0/Project-IV (possible effort, substance 52)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
+      "text": "Scout spotted cbw2580147369-commits/victory-arc-b580 (possible effort, substance 57)."
     },
     {
       "date": "2026-12-16",
@@ -12939,6 +12929,16 @@
       "date": "2026-12-16",
       "kind": "new",
       "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (tool, substance 45)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
+      "text": "Scout spotted alexec0de/GTA6OptimizationPort (possible effort, substance 35)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
+      "text": "Scout spotted mthblnnn/KovaGTA6 (possible effort, substance 68)."
     },
     {
       "date": "2026-12-16",
@@ -12993,17 +12993,17 @@
     {
       "date": "2026-12-16",
       "kind": "new",
+      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77)."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "new",
       "text": "Scout spotted Computer-genius1/GTA-VI-iPad-Edition-Unofficial-Project (possible effort, substance 90)."
     },
     {
       "date": "2026-12-16",
       "kind": "new",
       "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "new",
-      "text": "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77)."
     },
     {
       "date": "2026-12-16",
@@ -13128,7 +13128,7 @@
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 90)."
+      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 98)."
     },
     {
       "date": "2026-12-16",
@@ -13143,12 +13143,12 @@
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted dhannyell/chomp (tool, substance 67)."
+      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 51)."
     },
     {
       "date": "2026-12-16",
       "kind": "new",
-      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 51)."
+      "text": "Scout spotted dhannyell/chomp (tool, substance 67)."
     },
     {
       "date": "2026-12-16",
@@ -13495,24 +13495,38 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-16T07:00:36.963Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 170 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-16T07:00:36.963Z",
+    "lastRun": "2026-12-16T09:57:28.070Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 174 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-16T09:57:28.070Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
+      "outlet": "Huntress",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
+      "date": "2026-12-16T07:55:50.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 PC port update: Current status explored",
+      "outlet": "Sportskeeda Tech",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeE5GODE5OHN6U2t2QUlqcDBWQ1hqcHZ0SlRSLUZNaFAxWUFaSXdKZjh3MVVzajNiYXNVMm40VlNhYnVwbWg5ZlJGd29VeU9FdUs0Z0dVbVdxZXhEMzVVSTRNaTc5ejBVQzMyclZJUV9TOVZCSmE1Z3N5eWlDa0ljRC01N1d3b05Jb3E3MnFn?oc=5",
+      "date": "2026-12-16T07:38:16.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Hackers Use Fake GTA 6 PC Version to Spread Malware and Steal Crypto Wallet Data",
+      "outlet": "WEEX",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGptMk13VGVtMWw2N1o1TkJSRGo0bUdrUmJwdWplazNLQ3lpUDVxbmtXYWNCM2hnc0RJakVuNzBGY0d6WWh3bU51T0I2SFMxTWcxS1BqZ2NfY1Q4NDdSdWlCcC11TTVtVmdyQXNtNFlZWG9lNnRzTk1VN2lqUFBQZ1gxNVVNLXJSZ1o5aHg0N3lwMVNyWVoybmNxdkZ2U3BRM3M0c0pQX3ZEUTZTdEZNMWpDWU13MEc4YTgyLTk3NjhNWm5vVTVJWm0wa2x2M0d6S1ljUA?oc=5",
+      "date": "2026-12-16T07:04:39.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA VI VODKA PC Port Tops 30 FPS, Gains 20% on RTX 5080",
       "outlet": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMGJUYmxkUGRDalV1MnpQcGUzWXM2cjYyODdaRmFQTkdBQXozVkJqTXhRVzlkUmtjVXlhazZ1RHh2ZGdlZC1tT2FJSGVUMmVhSTBpZnEzZjI0MlNOYWVSQlpqWEN0RHhfa0hKSUc4UU1RcWZHUW9rUnZ1b0ZfZnVPVHJBd01WaHd1d3NveF8wam9HakpXbEE0?oc=5",
       "date": "2026-12-16T06:26:50.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
-      "outlet": "Huntress",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
-      "date": "2026-12-16T00:54:46.000Z",
       "via": "Google News"
     },
     {
@@ -13597,6 +13611,13 @@
       "outlet": "BigGo Finance",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyTU1oU3M4U0E4NGVRbzFRaUlZRld6QVN5aVBiMDFpTDJQUnFlbURrNzd6c1pQTTZ0ZzhJb1lEUHZGdmlZMGJCNmQyT0NQRUZPdTFqRVFzYTFZS2tRakJ1VDhPQjBOOFdDMVlGX0FBY1l5b2t6MFE?oc=5",
       "date": "2026-12-15T14:35:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Final Fantasy VII Revelation PC Requirements Revealed: 250GB SSD Space, More Than GTA 6",
+      "outlet": "ThePCEnthusiast",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLW9pazR5WTdqOWxYcWdMbFhFXzhheFhHenVZdXBTVW5sZHlsLXl0MjZYSi1LUmlIMjRUVVpvMEcxeHU5cmRJamwwWHFhVWNxN0Q5MDRVUWlZWnhtT1VoM0pCMDVBWllUdUgxQ19hbjg1aVlVOERhQjRrMGNXZVhpZnZGbExIc2c?oc=5",
+      "date": "2026-12-15T14:24:05.000Z",
       "via": "Google News"
     },
     {
@@ -13688,27 +13709,6 @@
       "outlet": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORWFLQWt0N25OMVhxU3NXckllRFZiOHBPNDQ1SmxMbmlCdDJzcjhwdUFiNlp6TXAxdFNpRWJkR3ZxZDRUNjNsdy1wT2oxWG85a1NCVkxYWS1zNlZ4cFgtNmxBaTE5cXdpOWo2LU5kRFRsNzdtMmZGZXNHdGFBU01FNzhwSDZwYjRRZmFQSg?oc=5",
       "date": "2026-12-15T00:56:44.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Ex-Rockstar dev says fan made GTA 6 PC ports could speed up official release",
-      "outlet": "Dexerto",
-      "link": "https://www.dexerto.com/gta/ex-rockstar-dev-says-fan-made-gta-6-pc-ports-could-speed-up-official-release-3436910/",
-      "date": "2026-12-14T23:19:00.000Z",
-      "via": "Bing News"
-    },
-    {
-      "title": "Modder runs GTA: Vice City Stories through a PS2 emulator on the GTA 6 protagonist's virtual console",
-      "outlet": "Mezha.ua",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQXlJUkljckxLY0NvQXdEMFJONVNCMkdPTzNzT2ZPZGhsV3ZodUNDOWhONHd6cUhNRnR5NWlKR2lNeGI3czhDaFEySkRBUmVxamZ0aGt1RXF0bTh5Mm56Q2x6TnVqMVlaNTVtU0FVa0VxWjRpS2VHYlc3N3hMbVk0YWJQR3BOZWRyZ0NwNlpIMUlzd9IBlwFBVV95cUxPZ3o2OHNWVzdnUHNVTUQzOThaQ25fZ05BcG80LUZuUExGM2N5dklTMHA2eWJQX1FWTWloSDF6dGlNYUNYVVRRTWFTS1ZjUXJQems1MTRMYjl1cWcyazFVdzBOWDFYY1V1N1phNGNDR2dpRXBPdk80MVViemc1Zm1Vc1ZibUo2dVB0d1JudG1jUlVlNXlPLVdv?oc=5",
-      "date": "2026-12-14T22:57:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "FF7 Revelation PC Specs Confirm It's Bigger Than GTA 6 (In Storage) - IGN Daily Fix",
-      "outlet": "Yahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSUJGSXo0UExLczZZZS1jVWNiUzRzcl9OU1h6d2lUdUNGR1BqSDZneWFzWk82UWlTU1VvRndVVmlwaldPYUR4SzZYbkNzbjNWYlF5ZjM4aVdEUFRYYnlkbHU3RXltU0dhTG9jTFEwODQxeWFqZTAzNmMxNmVXeDFpMVRB?oc=5",
-      "date": "2026-12-14T22:15:01.000Z",
       "via": "Google News"
     }
   ],
