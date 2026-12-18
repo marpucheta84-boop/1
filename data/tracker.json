@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:53:45.700Z",
+  "updated": "2026-12-18T21:42:04.398Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -3578,7 +3578,7 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 203,
+        "stars": 204,
         "pushedAt": "2026-12-18T06:02:42Z"
       }
     },
@@ -3650,7 +3650,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1258,
+        "stars": 1259,
         "pushedAt": "2026-12-17T21:36:10Z"
       }
     },
@@ -4388,7 +4388,7 @@
       "name": "VictoryX",
       "description": "An experimental Xbox Series compatibility runtime for Windows, focused on native execution, rendering accuracy and performance.",
       "language": "HLSL",
-      "stars": 59,
+      "stars": 60,
       "createdAt": "2026-12-03T01:14:34Z",
       "pushedAt": "2026-12-16T11:43:07Z",
       "defaultBranch": "main",
@@ -13260,6 +13260,27 @@
       "pushedAt": "2026-11-22T13:09:29Z"
     },
     {
+      "repo": "pixl27/StreetLaw",
+      "reason": "thin (substance 7)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T19:26:27Z"
+    },
+    {
+      "repo": "san7712/San-AMD-Enhanced",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T19:24:17Z"
+    },
+    {
+      "repo": "SirReborn/wardrobe-studio",
+      "reason": "thin (substance 31)",
+      "auto": true,
+      "seenAt": "2026-12-18",
+      "pushedAt": "2026-12-18T20:18:19Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -13271,22 +13292,22 @@
     {
       "date": "2026-12-18",
       "kind": "new",
+      "text": "Scout spotted jzvgrow-dot/Xanax (possible effort, substance 65)."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "new",
       "text": "Scout spotted Rohitghosh14/gta6-review-sentiment (tool, substance 49)."
     },
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted ImMrHak/LarpWheel (possible effort, substance 64)."
+      "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
     },
     {
       "date": "2026-12-18",
       "kind": "new",
       "text": "Scout spotted VI-MP/VI-MP (possible effort, substance 38)."
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "new",
-      "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
     },
     {
       "date": "2026-12-18",
@@ -13316,7 +13337,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (tool, substance 43)."
+      "text": "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (tool, substance 42)."
     },
     {
       "date": "2026-12-18",
@@ -13386,12 +13407,12 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
+      "text": "Scout spotted j1m1l0k0/v0 (possible effort, substance 83)."
     },
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted j1m1l0k0/v0 (possible effort, substance 83)."
+      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
     },
     {
       "date": "2026-12-18",
@@ -13441,12 +13462,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted astronordic/shardt-larp (possible effort, substance 84)."
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "new",
-      "text": "Scout spotted ivnls/IntegratedArc (possible effort, substance 97)."
+      "text": "Scout spotted ivnls/IntegratedArc (possible effort, substance 96)."
     },
     {
       "date": "2026-12-18",
@@ -13492,6 +13508,11 @@
       "date": "2026-12-18",
       "kind": "new",
       "text": "Scout spotted elgatosr330/gta6-scarlett-research (possible effort, substance 76)."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "new",
+      "text": "Scout spotted bibaabooo/gulfstream (possible effort, substance 68)."
     },
     {
       "date": "2026-12-18",
@@ -13551,7 +13572,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted Buzzacar0/vicerpf-buzzacaro (tool, substance 43)."
+      "text": "Scout spotted Buzzacar0/vicerpf-buzzacaro (tool, substance 39)."
     },
     {
       "date": "2026-12-18",
@@ -13611,7 +13632,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted Modmee/modmee-character-editor (possible effort, substance 65)."
+      "text": "Scout spotted Modmee/modmee-character-editor (possible effort, substance 68)."
     },
     {
       "date": "2026-12-18",
@@ -13621,7 +13642,7 @@
     {
       "date": "2026-12-18",
       "kind": "new",
-      "text": "Scout spotted crazyriddler/xbased (possible effort, substance 59)."
+      "text": "Scout spotted crazyriddler/xbased (possible effort, substance 60)."
     },
     {
       "date": "2026-12-18",
@@ -13934,9 +13955,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-18T18:53:45.700Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 182 new candidates, 0 flagged, 5 errors.",
-    "lastDmcaCheck": "2026-12-18T18:53:45.700Z",
+    "lastRun": "2026-12-18T21:42:04.398Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 181 new candidates, 0 flagged, 5 errors.",
+    "lastDmcaCheck": "2026-12-18T21:42:04.398Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
@@ -13981,6 +14002,20 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QR05XUjJqX2ppcVdHUEhDVHJZNDdCMGZCcWpZSmItTU1hU2pYcWFSVUFUSllpVzlEWEV3OHlTM1owNnRjVzZ5T2tnUEJLX2lLWGR6bllvVkVoQQ?oc=5",
       "date": "2026-12-18T10:56:21.000Z",
       "via": "Google News"
+    },
+    {
+      "title": "GTA 6 Could Hit PC By March If Sony's DualSense Leak Proves True",
+      "outlet": "HotHardware",
+      "link": "https://hothardware.com/news/gta-6-could-hit-pc-by-march",
+      "date": "2026-12-18T10:30:00.000Z",
+      "via": "Bing News"
+    },
+    {
+      "title": "GTA 6 DLC clues point toward 3 possible new locations, Rockstar sleuths reckon",
+      "outlet": "GamesRadar+ on MSN",
+      "link": "https://www.msn.com/en-us/news/other/gta-6-dlc-clues-point-toward-3-possible-new-locations-rockstar-sleuths-reckon/ar-AA2jTuqa",
+      "date": "2026-12-18T09:54:52.000Z",
+      "via": "Bing News"
     },
     {
       "title": "GTA 6 leaks: Verified incidents and download risks",
@@ -14134,20 +14169,6 @@
       "outlet": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRF9EQ3lLbGpfWTRiSGQ0WFhZYlRIWm5BSDlmbFAwMzI2VGx1cWFnSVZjWDR2TGg0aXRTc05paXNhZURvcXRFcExzbUt3OXFCSlR1UGUxV3luOU1FVlBSX2ZzSUUzVUFFNWd5LVBYemMtR2FQMXZ2Uko3VlVteER0djVtV3NFcGRJN1J0V2tNMmFXSl9nZjF0eGRzcEs?oc=5",
       "date": "2026-12-17T15:07:40.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "China Outright Bans GTA 6 From Livestreaming Sites, But Players Are Still Finding Workarounds",
-      "outlet": "IGN Pakistan",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdjVrUU9kVGhfejFqVkloR1F2R3FaV2hXRTdLMUNOM1dlX0ppQkVRYUdCeXEtQ1oxWHJTcUlIYXc5OWxhMUdOU0ZuMWJ0WVlNSTJ3Vlg5b3lNekdsWlJITGZZYnk1aDFSNUl2V0d5MEhfN2F2Q1NMOEVpTjdDUGdnOElYQ1lmNFpQbzhxRU15TnE1N0wxbTB2VlpxZ2wtc1lSTm5BUGdtSFVmS2k4Ym9SSFNDV1YxZUFDWTIwVXhTd3o5UzFLeUN4ME84eUYxTUMxa2NseGhqSmRqcTRuZVB1V19uOXpCaVU?oc=5",
-      "date": "2026-12-17T15:03:50.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 fans brace for huge Netflix reveal after major gameplay leaks",
-      "outlet": "Herald.Wales",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGd2X1otUDdfZTNSZHZia3ctR3JMUkdEMGI2WngwUjR4VTItZktFNTNveENaamY3Z1cyRDFJWFlLY29wQnZTNFVieW1fbEhRd3FWMU1ta2t2MDNycm1WSVZUNTdNLXc3UVRTRjdKLWc1UGZMcnJra3JyWXJFMG5WQ3ZUd2hyc1ZfXzVIekNObUo1Tkpfb3pvOHA0R1JWdzBkYXhwbU1R?oc=5",
-      "date": "2026-12-17T14:48:06.000Z",
       "via": "Google News"
     }
   ],
