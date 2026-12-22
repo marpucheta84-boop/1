@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:54:14.752Z",
+  "updated": "2026-12-22T18:57:41.862Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -3578,7 +3578,7 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 211,
+        "stars": 212,
         "pushedAt": "2026-12-20T05:45:04Z"
       }
     },
@@ -3650,7 +3650,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1305,
+        "stars": 1306,
         "pushedAt": "2026-12-19T17:47:39Z"
       }
     },
@@ -4571,7 +4571,7 @@
       "id": "auto-clone-networks",
       "pattern": "Networks of cloned repos",
       "label": "",
-      "count": 118,
+      "count": 119,
       "reason": "Installer lures and re-uploads sharing a name or description across several repos. Flagged automatically by the scout.",
       "members": [
         "FREE-GTA6-LOADING/.github",
@@ -4691,14 +4691,15 @@
         "Mrsalai/kalinka",
         "Scrambled5962/vodka",
         "SubstanceChain/gta6-pc-setup",
-        "Falsedraresurrect/gta6-pc-larpcity"
+        "Falsedraresurrect/gta6-pc-larpcity",
+        "hawerjamon/vodka"
       ]
     },
     {
       "id": "copies",
       "pattern": "Re-uploads of tracked projects under other accounts",
       "label": "",
-      "count": 149,
+      "count": 150,
       "reason": "Copies can be quietly modified to bundle malware. Only use the original repositories linked in the race above.",
       "members": [
         "FaelSemW/RafaVI",
@@ -4849,7 +4850,8 @@
         "skuza-oss/vodka",
         "robertzywx-crypto/gta6portgtx1660SUPEROC",
         "vruizz22/vodka",
-        "Nazzgy/RPF9-Explorer"
+        "Nazzgy/RPF9-Explorer",
+        "skuza-osss/vodka"
       ]
     },
     {
@@ -13892,6 +13894,39 @@
       "pushedAt": "2026-12-20T23:45:59Z"
     },
     {
+      "repo": "skuza-osss/vodka",
+      "reason": "copy of JamesCicada/Cal (92% same README)",
+      "seenAt": "2026-12-22"
+    },
+    {
+      "repo": "ihateturtles41sigma/larp-rdna1",
+      "reason": "thin (substance 22)",
+      "auto": true,
+      "seenAt": "2026-12-22",
+      "pushedAt": "2026-12-22T16:47:57Z"
+    },
+    {
+      "repo": "Sumo1433/SumoNoir-Achievements",
+      "reason": "thin (substance 31)",
+      "auto": true,
+      "seenAt": "2026-12-22",
+      "pushedAt": "2026-12-21T08:45:55Z"
+    },
+    {
+      "repo": "Kertadz/Carbon-VI",
+      "reason": "thin (substance 19)",
+      "auto": true,
+      "seenAt": "2026-12-22",
+      "pushedAt": "2026-12-22T17:14:05Z"
+    },
+    {
+      "repo": "albert79711/ped-wanted-911-mod",
+      "reason": "thin (substance 27)",
+      "auto": true,
+      "seenAt": "2026-12-22",
+      "pushedAt": "2026-12-22T04:52:05Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -13900,6 +13935,21 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-22",
+      "kind": "new",
+      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 76)."
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "new",
+      "text": "Scout spotted Elgeryy1/ocaso (possible effort, substance 50)."
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "new",
+      "text": "Scout spotted czdtech/gta6-pc-port-checksums (tool, substance 38)."
+    },
     {
       "date": "2026-12-22",
       "kind": "new",
@@ -13948,7 +13998,7 @@
     {
       "date": "2026-12-22",
       "kind": "new",
-      "text": "Scout spotted Alekesiii/JLVI (possible effort, substance 69)."
+      "text": "Scout spotted Alekesiii/JLVI (possible effort, substance 68)."
     },
     {
       "date": "2026-12-22",
@@ -14113,11 +14163,6 @@
     {
       "date": "2026-12-22",
       "kind": "new",
-      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 90)."
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "new",
       "text": "Scout spotted blockgameentity/Bloody (possible effort, substance 90)."
     },
     {
@@ -14163,11 +14208,6 @@
     {
       "date": "2026-12-22",
       "kind": "new",
-      "text": "Scout spotted MahanYTT/VIctory-MA (possible effort, substance 88)."
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "new",
       "text": "Scout spotted virutas7/Darper (possible effort, substance 75)."
     },
     {
@@ -14178,12 +14218,12 @@
     {
       "date": "2026-12-22",
       "kind": "new",
-      "text": "Scout spotted SnixSlash/Angel9-Explorer (possible effort, substance 64)."
+      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 57)."
     },
     {
       "date": "2026-12-22",
       "kind": "new",
-      "text": "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 59)."
+      "text": "Scout spotted SnixSlash/Angel9-Explorer (possible effort, substance 64)."
     },
     {
       "date": "2026-12-22",
@@ -14248,16 +14288,6 @@
     {
       "date": "2026-12-22",
       "kind": "new",
-      "text": "Scout spotted VGLALALA/vodka-rdna (possible effort, substance 74)."
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "new",
-      "text": "Scout spotted crazyriddler/xbased (possible effort, substance 62)."
-    },
-    {
-      "date": "2026-12-22",
-      "kind": "new",
       "text": "Scout spotted Slaktarn700/SlaktarnVI (possible effort, substance 53)."
     },
     {
@@ -14299,6 +14329,11 @@
       "date": "2026-12-22",
       "kind": "new",
       "text": "Scout spotted gitlab.com/Ahmet-Dedeler/Percy6Stars (substance 44)."
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "flag",
+      "text": "New Take-Two DMCA notice on GitHub (9 repos, mentions GTA VI)."
     }
   ],
   "history": [
@@ -14598,16 +14633,44 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-22T15:54:14.752Z",
-    "lastSummary": "17 refreshed, 0 READMEs changed, 188 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-22T15:54:14.752Z",
+    "lastRun": "2026-12-22T18:57:41.862Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 184 new candidates, 2 flagged.",
+    "lastDmcaCheck": "2026-12-22T18:57:41.862Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
     {
+      "title": "New Take-Two DMCA notice filed on GitHub (9 repositories)",
+      "outlet": "GitHub DMCA log",
+      "link": "https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md",
+      "date": "2026-12-22T12:00:00.000Z",
+      "via": "DMCA watch"
+    },
+    {
+      "title": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
+      "outlet": "HotHardware",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9keEJYTnpqTVlVbnlTMExKTDR5RHA3c0E3OWliOGs2SDQ2S2JaajVBanloUl9yM1NfUXl3NU5CeDBaVlEwQ0dfNnFLNE8wN0t3VEJyX1E1amV0RWVidlNyZ0w0UlVsVDZqNzlrZ2ZObmhlUm8?oc=5",
+      "date": "2026-12-22T17:35:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 Steam Deck Possibility Grows With Linux Port",
+      "outlet": "Ubergizmo",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqdGZBYThYNUNieVpHNHRhN21RLW5sVWRkdUxXU1F6NHk1aUpqa3RpS3Mzdlg4V0FJbDFZMEh0UDg3VmtGTjNMQWhveTJ6ekZ2SXF0bzgzc0ZRcUg1VWhyMTNQNkJDazRpNm51dHBSdmE?oc=5",
+      "date": "2026-12-22T16:00:45.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA VI Malware: REVSTEALER Behind an MSI, Node.js, and a Type-the-Code Gate",
+      "outlet": "Huntress",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIa2Fra1BkMTdzWTdKQXJQLWtuVXB3Z091RkE0Z0xIMENMVEpsZldkdDlxN2FSc3ozbFFFaEFqcGd6QS13MS0wSU43cG1LT25zV1hNZnA3QlBaZw?oc=5",
+      "date": "2026-12-22T15:56:12.000Z",
+      "via": "Google News"
+    },
+    {
       "title": "GTA 6 finally runs locally on Steam Deck at up to 45 FPS without a PC port, but there is a massive catch",
       "outlet": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxObC1pai16N3JRZDRFUElPT3ZEZTFUbm5YaTFRZlpPS3NDNF9JeTRtLTIyOFJtbUZIUTJtLUc1N0Vhdk5wNHg5T0V4ZzhoMVFtRkNXZWgyRmxlNUZ2ai0xZUx4cVdpRjVITEtWZFI1V2JYRXFZRTRBQ3pOb0NDSWh5Tl9uak5XTENsaXlzZndjTmFYaUVISm9BaUNOZW5DMU1neGFKWmRtOFRpUnBVZE0yQ3dyS0FMbWU1X2pUclNubEoxeGdqODItaDRFZ3d3cVVYSmo0OEVXV0lUQ1o5bjVWenhSWll4cnVCdGFRc0RvUTBSQ3YwZmtGMzh1bnhiRVQwZXptY0p0QjEySWQ0X0VJdElPTVpuU25CLUt4bTB2RWkxczFNaGcwdXF4OHI2cmtnR0x5bzYzSjZwS2RFM2Z0akR0bENRSnlNd01wNkxxQm9yU0dMMUlOOGt1WEIzb290LVHSAZcCQVVfeXFMT1VUQkZoQWpZRWJSc3lPTjlsRndwZl9JY21mcGo5WU95X2RCVUhQUFloOGh1Z3E3QnQ2ODcxQ0E5ZG9GeWJtcHhTamZUMlR6TkRVOFVFakhnSldBSzZ6eTVWajltMHJWekUyZGJGQnU2UVlfbXYtWUxSZXZBcV94WDBkSEhmMUEyT19GNEFxaHZOQXNiWV96emY3X3Rhc29tRVAwbm40dllaRHZZdWp3aHo3Ukg2Zm1WTkJLazNjeTVBQjRGUWdKVlpqZFg5bTJjUlNPaURzZEt4WXNGRld4QUdvSlpSNmtSNHA3NERKNjRNbVFSRHJsT3RwZnkxNC1XZkZlRXRmc0JMckY2cUJYTmh5Y001TUdV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZlpkRzJHdmV0cGdsVTRKZE13cFR2Q1MySEdZYzFvRUVPMkNDNk5KU0Jpb0hZOEtBTlRHUWNxTzJ3OXJvc2FGaWdLNkI3U3lZekdVbUtnQVA5Z3ZwdmwySDEtR2NmQS1mOC1fcDlnTWRTbGY4UnR5MHBsN3duS0tocXg3REowVjNoWHNvN1B2X3BDQl9UYTBlYm5VejloMXV6OGRDaUt4aXN1YXJVdTRVT19nSVNfWGdObUJSMEhFU0RsOU84QktVdGVTQ2stb3ZaQXVnYmNZMTVhYnJWbVAyeEFIRFN1b2FXam1YVE1YTk9hazd0VnBtOFE0TkUyc2RRLW5zd1h5ZjNsaEltSnh0djZB0gGXAkFVX3lxTE9VVEJGaEFqWUViUnN5T045bEZ3cGZfSWNtZnBqOVlPeV9kQlVIUFBZaDhodWdxN0J0Njg3MUNBOWRvRnlibXB4U2pmVDJUek5EVThVRWpIZ0pXQUs2enk1Vmo5bTByVnpFMmRiRkJ1NlFZX212LVlMUmV2QXFfeFgwZEhIZjFBMk9fRjRBcWh2TkFzYllfenpmN190YXNvbUVQMG5uNHZZWkR2WXVqd2h6N1JINmZtVk5CS2szY3k1QUI0RlFnSlZaamRYOW0yY1JTT2lEc2RLeFlzRkZXeEFHb0paUjZrUjRwNzRESjY0TW1RUkRybE90cGZ5MTQtV2ZGZUV0ZnNCTHJGNnFCWE5oeWNNNU1HVQ?oc=5",
       "date": "2026-12-22T15:45:00.000Z",
       "via": "Google News"
     },
@@ -14785,37 +14848,17 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhYm1QOGd4UEd5aGdPU1VHWFlVMjhrQ1lPZ1hyR1pKdHVicnlOaDJMS3JlbkxfcVFzXy00ZkdzSXQyWjJScTliZ1VzNUxMcjlnOV9EREZUWGoyaS11cnlEc0lLbnVGWUItWGlpdmctWk8?oc=5",
       "date": "2026-12-21T19:24:11.000Z",
       "via": "Google News"
-    },
-    {
-      "title": "Take-Two issues GTA 6 PC port cease-and-desist notices",
-      "outlet": "games.gg",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSktSb0VNU29WdzZoM0ZXTTdpUnVBbEJxYzFDTUYyVlMwUU5PLTMwcDNOVVdjUkQ4dG9xQi1QU2lBSXNSY2ViV3JXVVNrbnZTeUNqOUNjSGxiYWpuUTBuWGtCRTZjZkwwRlFJUWc5V1dldFYwRGEzd1ZXUGI2eGlldDZzNA?oc=5",
-      "date": "2026-12-21T19:19:20.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Online Leak Reveals PS5 and Xbox Crossplay, Gambling, and Subscription Plans",
-      "outlet": "Yahoo Tech",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSVh4Wl9NRWE3T0Z1N0JTRXZpZ1JfUzNfbG1tMmpUbkUxYXlWSkRzUlhOVkI2YjdLeDdNTUYxaTBzek9yV3A0SnBYNTQ4bXlrRTN2OXkxWTliMHN6bUY4NS1xSVl6eElNSzAxZFcwb3lhV1dtT1ZtZU9hWXVoVlJXNDZnMjRtQQ?oc=5",
-      "date": "2026-12-21T18:54:53.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 PC Vs Xbox Series X Showdown Hints At What Rockstar Could Deliver",
-      "outlet": "HotHardware",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UVElia2p0YnRmOEV4emNvamJoZ0xfU0dZVU9iNDdTVEg1NzVsUVJ0dHVsM1c4Qno5YkFndWdkYVlxOG1UVThPeXEtdGNNWF81YThobWJCRERoVi14OTFsbEZGeFhJOXhSQ0xLQUd4aXk?oc=5",
-      "date": "2026-12-21T18:41:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 on Linux: Unofficial Port Reaches 30fps on AMD",
-      "outlet": "HiTech.Expert",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vSHFpd2pqM3JUZk1OZlhySllvUlRtNTVzak5MeEtWT1FGc1gwZThnbng4TWxBdV9zUldSd1hHU2FfQ3BURGM3OWs3emx5c0VIR0g2MTgtYU0xSzlRWmFMb2xLSGVGN0xh?oc=5",
-      "date": "2026-12-21T18:11:48.000Z",
-      "via": "Google News"
     }
   ],
   "dmca": [
+    {
+      "path": "2026/12/2026-12-22-take-two.md",
+      "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md",
+      "date": "2026-12-22",
+      "repoCount": 9,
+      "gta6": true,
+      "tracked": []
+    },
     {
       "path": "2026/12/2026-12-15-take-two.md",
       "url": "https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md",
