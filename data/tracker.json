@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:56:17.365Z",
+  "updated": "2026-12-24T07:10:36.735Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -2816,7 +2816,7 @@
       },
       "verification": "self-reported",
       "stats": {
-        "stars": 62,
+        "stars": 63,
         "forks": 5,
         "openIssues": 3,
         "createdAt": "2026-11-21T16:49:38Z",
@@ -3578,8 +3578,8 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 216,
-        "pushedAt": "2026-12-24T03:34:12Z"
+        "stars": 217,
+        "pushedAt": "2026-12-24T04:33:41Z"
       }
     },
     {
@@ -3650,7 +3650,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1348,
+        "stars": 1349,
         "pushedAt": "2026-12-23T21:49:39Z"
       }
     },
@@ -8492,13 +8492,6 @@
       "pushedAt": "2026-11-27T22:33:20Z"
     },
     {
-      "repo": "wzyyyyyyy/LeviWineBridge",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-11-28",
-      "pushedAt": "2026-11-27T17:26:43Z"
-    },
-    {
       "repo": "shrewbrewsh/OpenRPF9",
       "reason": "thin (substance 6)",
       "auto": true,
@@ -12099,13 +12092,6 @@
       "pushedAt": "2026-12-15T19:32:12Z"
     },
     {
-      "repo": "recompdev/tequila",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-15",
-      "pushedAt": "2026-12-15T21:18:11Z"
-    },
-    {
       "repo": "Okaf6/TZ-VI-Launcher",
       "reason": "thin (substance 25)",
       "auto": true,
@@ -14205,6 +14191,34 @@
       "pushedAt": "2026-12-20T18:46:55Z"
     },
     {
+      "repo": "rblulty/gta6_aimassist",
+      "reason": "thin (substance 0)",
+      "auto": true,
+      "seenAt": "2026-12-24",
+      "pushedAt": "2026-12-24T05:10:22Z"
+    },
+    {
+      "repo": "wzyyyyyyy/LeviWineBridge",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-24",
+      "pushedAt": "2026-12-24T03:05:37Z"
+    },
+    {
+      "repo": "recompdev/tequila",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-24",
+      "pushedAt": "2026-12-24T05:39:23Z"
+    },
+    {
+      "repo": "ZironZ/melonDS-X432R-Plus",
+      "reason": "fork",
+      "auto": true,
+      "seenAt": "2026-12-24",
+      "pushedAt": "2026-12-17T15:02:24Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -14213,11 +14227,6 @@
     }
   ],
   "changes": [
-    {
-      "date": "2026-12-24",
-      "kind": "new",
-      "text": "Scout spotted Poosala-Raju-Charyy/Cyberleak-Port (possible effort, substance 49)."
-    },
     {
       "date": "2026-12-24",
       "kind": "new",
@@ -14321,7 +14330,7 @@
     {
       "date": "2026-12-24",
       "kind": "new",
-      "text": "Scout spotted iaguu/leonida-linux (possible effort, substance 88)."
+      "text": "Scout spotted iaguu/leonida-linux (possible effort, substance 82)."
     },
     {
       "date": "2026-12-24",
@@ -14567,6 +14576,11 @@
       "date": "2026-12-24",
       "kind": "new",
       "text": "Scout spotted Modmee/modmee-character-editor (possible effort, substance 48)."
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "new",
+      "text": "Scout spotted codyrainy-bit/hustler-by-cointoss (possible effort, substance 61)."
     },
     {
       "date": "2026-12-24",
@@ -14927,12 +14941,47 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-24T03:56:17.365Z",
-    "lastSummary": "17 refreshed, 1 READMEs changed, 181 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-24T03:56:17.365Z",
+    "lastRun": "2026-12-24T07:10:36.735Z",
+    "lastSummary": "17 refreshed, 0 READMEs changed, 182 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-24T07:10:36.735Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 PC Port Tequila V0.6.0 Released With Improved Ray Tracing, Fewer Stutters, and Better Performance",
+      "outlet": "DSOGaming",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN1dEN3JpX0p3cTJnR3dTZG5HYklOS1RnUzRBYU9qM0RELW92MHQ2aU5ZRlQtaDcwZ3NiTzZTN0loS1lYYzU3RkpJREJ6bTNXRGZsM2E4ckJmSkNYdDNvUDZCY29ZSUFNZmRveUw0Nmp6TTdwTEQ4ZEVmc2NaRVVBSG9KWm5rcnVtV0VkMS1xTnkzdmVGa29qZGI4ZWpOUlNDR1JaWEJTeG8yRGxEelVySWJiaDMwZGxhUjQ4Y0d6Qks0SGpPNnpfeF9TRFhwUQ?oc=5",
+      "date": "2026-12-24T07:11:09.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Rockstar Rejects GTA 6 Online Leak as Cut Features Surface",
+      "outlet": "Limapagi",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BMUdyb1c2ODcxbUpyVXA5OVZFaUxwS0hQbURlbE9lUXhQZVpWeERndm9ZeXRNS3Nnc3lwVUdrZGRMTDJIZVE1MzRRSkFFTktycjd0b2NHLUlfSUp4RXhWZWZUU251T1NuYkt5M3lyX05UTUE?oc=5",
+      "date": "2026-12-24T04:35:59.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Rockstar Dismisses GTA 6 Online Leak Amid Cut Content Reports",
+      "outlet": "bsinews.id",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sREd2MTM0Ym9tSXhuaExKaGdMaG9HZEJKWHlUNi1zWEgzN2N3Vmo1MHBETHhMZkRwYjZJcGx5VDlTN0tRRTZqTjVMdXUtcUdUalhvc0hua0VNNnp5?oc=5",
+      "date": "2026-12-24T04:35:57.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Unofficial GTA VI PC layer Vodka gets a 0.9.2 launcher with mod profiles, one day after Take-Two's takedown",
+      "outlet": "Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORmFDNkh4ZnB0QXJpUGJKT3RGdXhacTlIdVdTOEphdTZlNVJkanNCQ1pic1FkX1BSZWdzYURJS2RUcGMxLTdQdHprdzM2a2ZldFBkeUJ1X2Nrc2RBcWZMby1LRFhldmdTWkxWZlZWZFFXYmlTeU5OMzd6SF9HaDk4TEpnRUdqNThQOV9HY2FMd2lOUnloU2VqSVlVc2YwelJaTXhBSnM1TEJhU3N5N2VJT2Z1RGFFSWhDRTQ5TTlST1lJYkdnV3hrZEFMUmFXZ1R4TjBveWxibDBQaUFOYkdWNHdBTV9RQQ?oc=5",
+      "date": "2026-12-24T04:34:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Take-Two requests removal of 2,441 unofficial GTA 6 PC port repositories on GitHub",
+      "outlet": "게임메카",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rOU9WWDFSclRGbW9rWFR2NzRjSTlVU1FpNlBGN2I3QXJCWGcxMHdYWjhoc2MxRXZmbVl2OTRManlRczJ0ekNxbWlIV1lTMl9FTFRLUEJNc2t6S2RX?oc=5",
+      "date": "2026-12-24T01:57:38.000Z",
+      "via": "Google News"
+    },
     {
       "title": "Take-Two's Latest DMCA Notice Knocks GTA 6 PC Port \"Vodka\" Off GitHub",
       "outlet": "TechPowerUp",
@@ -14973,6 +15022,20 @@
       "outlet": "GameGPU",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNDdqMnRDbUZFaW0zUE11ZkVrUDl4bHowWnE0Z3NMZDBmOG1yQ0FoSHEzYUVFY2JkNDcxWmtyYWFDMjNxcDcteVJJbkdxVVZOMVg1aGtsOFFTMGJPS0dNUE1vS1ZYWmxybnV1WncxcjZQaWJTUU01eEZiS2s0V3hoSkFnV0RHZEJZSzl6U0xyMmlOd0RROXVSNDE2Y093Y1REZkdfUjBsck9tSUZSSnlCODROZGp1aFRTZUE?oc=5",
       "date": "2026-12-23T17:40:40.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "How Accurate is the Viral GTA 6 “Naked Lucia” Leak?",
+      "outlet": "TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RSmkxUWNRNjFhaGxLaDZoTmM2UTFtNEVteWktZ1NPaUFRTkRxU3QzM2JudldaTldqZ2c4QWJ3OHYwSHFRNFNWNENtVmhsSDJiYjJvTmx1eE5pMEs1ZTRGSFowSTNZbEVKVFFoa0xoMVRhd0plek9BZ3lhTTJ5b28?oc=5",
+      "date": "2026-12-23T16:32:25.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Rockstar Games says GTA 6 leaks were emotionally invasive and difficult to handle",
+      "outlet": "Tech Edition",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdjRTQjJlTDhlMXNySXhXc19odm9Ka25aYjBwaW9HdkRnQ2pQZ0pVd0Y5WXg1ei1FdXZxbUVWWWNHLWRBd1J5eFN1R1JlXzRFa0s4YnBya21QNmk5cDZ2cDJkREV5bzQyakxwWlNORUtFcU5XTi1zeHl4OGFyUnI0WE50Y1BkMng0bEZlTFVhMExoalVuTExOOXk5M3pndUtHZ0JzQW1YRlg?oc=5",
+      "date": "2026-12-23T14:26:50.000Z",
       "via": "Google News"
     },
     {
@@ -15039,10 +15102,10 @@
       "via": "Google News"
     },
     {
-      "title": "How Accurate is the Viral GTA 6 “Naked Lucia” Leak?",
+      "title": "GTA 6 Leak 13 Reveals Beach Gameplay as Cyberleek Threatens Prologue Spoilers",
       "outlet": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RSmkxUWNRNjFhaGxLaDZoTmM2UTFtNEVteWktZ1NPaUFRTkRxU3QzM2JudldaTldqZ2c4QWJ3OHYwSHFRNFNWNENtVmhsSDJiYjJvTmx1eE5pMEs1ZTRGSFowSTNZbEVKVFFoa0xoMVRhd0plek9BZ3lhTTJ5b28?oc=5",
-      "date": "2026-12-23T08:25:43.000Z",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFU3VmZVeUFwdmdPc0xzQURCZ2dvc2d5RVYzNE9YdklWTDQyNUJoX2ZKMTZYU2Z0QzJkRTJqTTZMSFFDMlM0WjhDNmhTRjlfbVBVdUNvSzdUekRVY3ZqUkxvbVRuTW1ydTJ5NHlPWVRHUFh2LWdDRm0xb3pmN0QxRF96bHFVSHU4Q05tcVQxemdJYXhuVDY4cTJOYlpwQ1NvY3ZYM0VR?oc=5",
+      "date": "2026-12-23T08:37:37.000Z",
       "via": "Google News"
     },
     {
@@ -15092,55 +15155,6 @@
       "outlet": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkVsMlhuaDJTNS05YVozdEhDOHFEbUNMck9uNkFEZXp3anprcEROQmMxNUprc1lUVWpBQXlVYkpvSzBZWlZ6RzRWdmVQOERBMnlSeW9mZTFEdXo2X3NhZmpxVlFSQWhPMlRJY3FJVDJYZFluUEtFdXYxT1VRUjlNNkF1MHNySmQ4a1R3Y1pWN0JwT1N6SnpJ?oc=5",
       "date": "2026-12-23T03:03:26.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Is Liberty City coming to GTA 6? Rockstar hasn't said, but players found a hidden district",
-      "outlet": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTJEUGZ4WXB6N0h5Q1JYNVFobXZ1ZTVEc3Y3SlZUajRGZVVlak5lRXZnbHhrMjJTejVQRElzZDFFalRnYnFKT05OTHJ4Xzhic04yXzZ3YWxsLXRPRDVPbW51QmFueHI2VkpYQ1F6QUpWa01BMkloczlVT2xrQTctYU56ZWZrdU15OEFlSmJIM20xVk14RTBtZTZtX0NJSEV5ZTMzeUhScXZxQnAw?oc=5",
-      "date": "2026-12-23T02:13:29.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 VODKA fan port surpassed 40 FPS in 4K before Take-Two banned it again.",
-      "outlet": "GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX1o2ZUg1LWtwbF9tWUoxQXhVQlJ3eF82TjJYaEhnNmh2RmtOZDllblZpQVJaeEg3Q2NpWmN1OFBkSWN0WUpFSURXdE83Y0xGNnhDelNiV29HRmIyd3pscVN0dDdjVWxKcWlHVWFLdUlLQmNFRzQ2UURMaTVncUN6V0lkZnMxVmtBcVduWEczaHg0SEpHTDdaR2VhYk13MVJQLWx2MWZPck9ONlJMcUFDTlB5d2dpM093ampRdGNVMlV6eXc?oc=5",
-      "date": "2026-12-23T01:29:38.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "An insider has revealed Rockstar Games' new plans for GTA VI support and the release of a PC version in 2027.",
-      "outlet": "GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjN3MlZ1Mkx6R3VoRWlCb0Zma2c1N2RHYnRiTkFVc3l1eHFMN0JhUUpDQWh2WkFobkVfUlVMY2c4OW15NHVNQUpJd3RvQUNOREt4bUNTd3VhOGlaelpQMVRMV2paZ3U5QUZrZHBBUWRpWld2UlIwWU1MT3ljcEF1TEQ4NWZkZk83ejh3bS1tdkN2c0NwYXpvQl9hWngwMlE0MkN5ZW1KWWFIX2owUkhnWUJvREZhcy15U3FuZERtbGs0eGJLYzVJemlwZ25kb0U?oc=5",
-      "date": "2026-12-23T00:34:52.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Take-Two DMCA hits Vodka, the GTA 6 PC layer, and 2,441 GitHub repos",
-      "outlet": "news.lavx.hu",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbkpPZW9ySGhveTdiakdfX1duX1BrVmZKVmZUODE2anRIWE5RUzRyQVYxVzlTZnZULXpBRE94U2NKNnZmOF9fVEFDbUlaU3lKbFZnRUd1eFJrMUFwQVB0STdRb0tRdXFyTlZBd0lRV0dPTlVFaEl4QVFkcVlrWVJzMkdfTEdSUnZlcWtVSVJYNzkyZVJ2VjJBZE40NA?oc=5",
-      "date": "2026-12-23T00:30:45.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Leak Points to Over 500 Missing Songs",
-      "outlet": "OpenCritic",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTGh4d1ZNWUE1b2E3NzZiT0xQWXRvVXVrS1hnbDRRWVcxcHdWOTB4aVRVTnpqeVlhTlMwOF9zNzhnclI2WkdPaE9Oc0N5azhFY1l4QWd5UTk5R3liNl92UXZ5akdoeG83d09yMXMwTGlGNkZTSllqZzZoUTVJRGM2eFZWQQ?oc=5",
-      "date": "2026-12-23T00:19:27.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "VODKA's unofficial GTA VI PC port disappears from GitHub after Take-Two DMCA notice",
-      "outlet": "Inven Global",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTVCdF9FTFIyU0FfcXI0Z3ZCT3p4ejNGbDh0SlJHcXFoWXJaaGplZXNRbkxCOWl2c190eGhzc0JPbmxpcnFBMl8zYlg0Zzh5RXJ0TXVBcWU2cXBJMHhRb2IzNU1NVmtwckNxdVgwQnpSbkduUVJhMGZtRldWMk44S0lpRl93OGhkSmZ4V21DUEpPeEpWRVRiX3ByNWYwcm0yY3E0OXdNbEQxN0trWUZMMENtMTlGeGp1a0JhaHRodEt0VFE?oc=5",
-      "date": "2026-12-23T00:11:29.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Take-Two DMCAs popular Vodka GTA 6 PC port and 2,441 GitHub repos in new takedown",
-      "outlet": "Notebookcheck",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbklydDJXamJfUkpTbjliOVJvUUZQNzR5alpXQy0wbnVSQkNic1BmZTNEZWtILWY4cDRnQ29TbUhUSW1ZWTV3YmhlSzRSdF9JSmtNTkVRcXlMQmlOVWhxclFCNnZFQmhyRmlITVMydHdnX1NhZ3dyTFRycW5LVEdaQWpsVkt3Ul9SN2MtajJPTWFncnU5cDY2QUgwb1hXZUZFS1RNRFJ6c0UxUmRKSlFtaVNSRnNIblg1R1V3ZnE1UFM2VjZV?oc=5",
-      "date": "2026-12-22T23:41:00.000Z",
       "via": "Google News"
     }
   ],
