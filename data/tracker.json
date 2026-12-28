@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T15:54:53.171Z",
+  "updated": "2026-12-28T18:56:22.616Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -3884,7 +3884,7 @@
       "name": "vesper",
       "description": "AMD Radeon (RDNA 2+) Windows x64 DirectX 12 compatibility and renderer-porting runtime for Xbox Series titles. Native 1440p + FSR 4.1",
       "language": "Rust",
-      "stars": 204,
+      "stars": 203,
       "createdAt": "2026-11-27T22:14:32Z",
       "pushedAt": "2026-12-26T09:37:36Z",
       "defaultBranch": "main",
@@ -14815,21 +14815,40 @@
       "pushedAt": "2026-12-28T14:54:11Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-28",
-      "pushedAt": "2026-12-25T23:44:56Z"
-    },
-    {
       "repo": "gitlab.com/iiiris-org/wagtail-iiif",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2026-12-28",
       "pushedAt": "2026-12-28T15:49:23.889Z"
+    },
+    {
+      "repo": "dbalsom/uPD765",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-28",
+      "pushedAt": "2026-12-28T18:09:15Z"
+    },
+    {
+      "repo": "steanlab/gecko-slide",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-28",
+      "pushedAt": "2026-12-27T16:29:36Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-28",
+      "pushedAt": "2026-12-25T23:44:56Z"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-28",
+      "kind": "new",
+      "text": "Scout spotted viper-community/viper (possible effort, substance 57)."
+    },
     {
       "date": "2026-12-28",
       "kind": "new",
@@ -14839,11 +14858,6 @@
       "date": "2026-12-28",
       "kind": "new",
       "text": "Scout spotted PengVIn-pc-build/PengVIn (possible effort, substance 73)."
-    },
-    {
-      "date": "2026-12-28",
-      "kind": "new",
-      "text": "Scout spotted fixafail/portwatch-public (possible effort, substance 42)."
     },
     {
       "date": "2026-12-28",
@@ -14863,12 +14877,12 @@
     {
       "date": "2026-12-28",
       "kind": "new",
-      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 78)."
+      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 77)."
     },
     {
       "date": "2026-12-28",
       "kind": "new",
-      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 96)."
+      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 94)."
     },
     {
       "date": "2026-12-28",
@@ -15063,12 +15077,12 @@
     {
       "date": "2026-12-28",
       "kind": "new",
-      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
+      "text": "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77)."
     },
     {
       "date": "2026-12-28",
       "kind": "new",
-      "text": "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77)."
+      "text": "Scout spotted spacexjr/Netherite (possible effort, substance 83)."
     },
     {
       "date": "2026-12-28",
@@ -15083,7 +15097,7 @@
     {
       "date": "2026-12-28",
       "kind": "new",
-      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 87)."
+      "text": "Scout spotted RedLightDOWN/VIvidia (possible effort, substance 85)."
     },
     {
       "date": "2026-12-28",
@@ -15576,12 +15590,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-28T15:54:53.171Z",
-    "lastSummary": "16 refreshed, 0 READMEs changed, 164 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-28T15:54:53.171Z",
+    "lastRun": "2026-12-28T18:56:22.616Z",
+    "lastSummary": "16 refreshed, 0 READMEs changed, 165 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-28T18:56:22.616Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA VI has reportedly been recompiled into C for a native PC port but theres a graphics-centric catch",
+      "outlet": "Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX1RtcHBfcTBUckI1NlRueEMyb01FM2szT2IzU1BaelZlaktra0JyWlVZV3QxNXkzX2V2X3VHTTI0WjVqdEtfTm1uOEo4Smh5Qm9sM3VzcXNkNFpNQU5TWW5tNXA1a3ZQRk40WFEzUUh1amh6RHYtUWt0RVk4ajVnYmtuSEI0eVE1NUZBMmh2ZDVlWnhPUHVtZkR5bE5ReFFwRFh3aWhfVUZzay1kMEpfeDRfVWdtanhwQ2wxMDJiOWpjNzY3U0FFUUt2TEo2ZFFnUmhJUmZHVkRpNzhFNmZZ?oc=5",
+      "date": "2026-12-28T17:51:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 PC mods like Kerosene and Homestead now run on a jailbroken PS5 with VIModLoader",
+      "outlet": "Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdW9mcThtYjNVSEZvUjFId0t5elRkVkV1OFREZVBMMFVQamFqSWsyRFZCT2p2MXF4RG9jNDdLRkJZYXdScnFGaUpteXp6aTFsZXg3QTZ6X2w2eWg5Rk4wakU3alFzbU1Bd3dHV2NNSjNjdy1Jal9iVFU4QzBSLWVULTJYdEF5dDJEZHpON3hNYnFIY0dSTGgzdkNBTURzRlVVbGtVSGFkcVUxX1ZHUkp6dFFPeWJfRmZUUGpBbFl1cVZEcWV2ZjNHbkpjNA?oc=5",
+      "date": "2026-12-28T16:04:00.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 PC port's latest update improves ray reconstruction and fixes visual issues",
       "outlet": "Sportskeeda",
@@ -15704,7 +15732,7 @@
     {
       "title": "GTA 6 reported patch leaks and potential content updates",
       "outlet": "Open World Games on MSN",
-      "link": "https://www.msn.com/en-za/gaming/rockstar-games/gta-6-reported-patch-leaks-and-potential-content-updates/vi-AA2kqPQl",
+      "link": "https://www.msn.com/en-us/news/other/gta-6-reported-patch-leaks-and-potential-content-updates/vi-AA2kqPQl",
       "date": "2026-12-27T16:49:52.000Z",
       "via": "Bing News"
     },
@@ -15776,20 +15804,6 @@
       "outlet": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RSmkxUWNRNjFhaGxLaDZoTmM2UTFtNEVteWktZ1NPaUFRTkRxU3QzM2JudldaTldqZ2c4QWJ3OHYwSHFRNFNWNENtVmhsSDJiYjJvTmx1eE5pMEs1ZTRGSFowSTNZbEVKVFFoa0xoMVRhd0plek9BZ3lhTTJ5b28?oc=5",
       "date": "2026-12-27T09:06:20.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Leak Points to a Hidden Reduce Vignetting Setting",
-      "outlet": "Happy Gamer",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TcFluRDZTRERtR2QyWFc4VU1fZHRqUlNPN1lZUFY3Xy0ydUI5NW1rM1dGUDJqdDJseFpTank3S2ZCTllsU3VoS21zUHpCSzJtanhnSk9adjdGVkF6VVRuQVV3WGRrVzVaN1VDTHJta2F2YzdL?oc=5",
-      "date": "2026-12-27T08:57:46.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Cyberleek Leaks Lucia Customization & GTA 6 NPC Density",
-      "outlet": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYU91VnJldnVFcV9OZ1p6NHNoM3FJZFFJbGpWWnVoUmEtM3h3ellYa0xnZ2Y0UDA2R2JkU0N6YW9LVXpiNGxRMWNrMFNUUGcyaDFyWWo0MkdxTEtaOTc3bTBUWUNOTjVILUxZSmZIdEd0eVZ3cWJXVnlHYTA5aTRicDNkNmVlUQ?oc=5",
-      "date": "2026-12-27T08:55:43.000Z",
       "via": "Google News"
     }
   ],
