@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T03:58:21.993Z",
+  "updated": "2026-12-30T07:12:23.994Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -2655,15 +2655,15 @@
         "forks": 3,
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
-        "pushedAt": "2026-12-29T23:54:33Z",
-        "commits7d": 20,
+        "pushedAt": "2026-12-30T07:12:05Z",
+        "commits7d": 21,
         "archived": false,
         "missing": false,
         "missingStatus": 404
       },
       "assessedAt": "2026-11-22",
       "assessedBy": "claude",
-      "readmeSha": "24be4c5a35542b9b2b134721ff59327191048891e02b98fbd9ff11e5e5a5dd47",
+      "readmeSha": "dab52d57278c75235d6d7ea252f73a5d41510795b4c5408195fbcb3a1bfaf3c4",
       "claims": [
         {
           "milestone": "playable",
@@ -3651,7 +3651,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1413,
+        "stars": 1415,
         "pushedAt": "2026-12-29T11:24:21Z"
       }
     },
@@ -4572,7 +4572,7 @@
       "id": "auto-clone-networks",
       "pattern": "Networks of cloned repos",
       "label": "",
-      "count": 287,
+      "count": 335,
       "reason": "Installer lures and re-uploads sharing a name or description across several repos. Flagged automatically by the scout.",
       "members": [
         "FREE-GTA6-LOADING/.github",
@@ -4861,7 +4861,55 @@
         "stoproguenippers/gta-6",
         "stoproguenippers/vodka-launcher",
         "stoproguenippers/port-gta-6",
-        "GraniteSheriffFold/gta-6"
+        "GraniteSheriffFold/gta-6",
+        "stellarwatchmanfly/gta-6",
+        "stellarwatchmanfly/gta-6-github",
+        "stellarwatchmanfly/vodka-launcher",
+        "stellarwatchmanfly/gta-6-launcher",
+        "stellarwatchmanfly/port-gta-6",
+        "lacquerdolphincover/gta-6",
+        "lacquerdolphincover/gta-6-github",
+        "lacquerdolphincover/gta-6-launcher",
+        "lacquerdolphincover/vodka-launcher",
+        "lacquerdolphincover/port-gta-6",
+        "codekeeperimprove/gta-6-launcher",
+        "codekeeperimprove/gta-6-github",
+        "codekeeperimprove/vodka-launcher",
+        "codekeeperimprove/gta-6",
+        "codekeeperimprove/port-gta-6",
+        "Boundarytrucharm/gta-6-github",
+        "Boundarytrucharm/gta-6-launcher",
+        "Boundarytrucharm/gta-6",
+        "Boundarytrucharm/vodka-launcher",
+        "Boundarytrucharm/port-gta-6",
+        "PantherRecognize/gta-6-launcher",
+        "PantherRecognize/gta-6-github",
+        "PantherRecognize/vodka-launcher",
+        "PantherRecognize/gta-6",
+        "PantherRecognize/port-gta-6",
+        "Outpostuepiazza/vodka-launcher",
+        "Outpostuepiazza/gta-6-github",
+        "Outpostuepiazza/gta-6",
+        "Outpostuepiazza/gta-6-launcher",
+        "Outpostuepiazza/port-gta-6",
+        "TailSquidFoster/gta-6-launcher",
+        "TailSquidFoster/gta-6",
+        "TailSquidFoster/vodka-launcher",
+        "TailSquidFoster/gta-6-github",
+        "TailSquidFoster/port-gta-6",
+        "Fieldbencontinue/gta-6-github",
+        "Fieldbencontinue/gta-6-launcher",
+        "Fieldbencontinue/gta-6",
+        "Fieldbencontinue/vodka-launcher",
+        "Fieldbencontinue/port-gta-6",
+        "StampIllusionist/gta-6-github",
+        "StampIllusionist/gta-6-launcher",
+        "StampIllusionist/vodka-launcher",
+        "StampIllusionist/gta-6",
+        "StampIllusionist/port-gta-6",
+        "goliathelephanttruss/gta-6-launcher",
+        "goliathelephanttruss/gta-6-github",
+        "goliathelephanttruss/gta-6"
       ]
     },
     {
@@ -15199,6 +15247,20 @@
       "pushedAt": "2026-12-30T03:17:33Z"
     },
     {
+      "repo": "gitlab.com/git-fed/Pokemon-GTA-5",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-30",
+      "pushedAt": "2026-12-30T01:22:22.714Z"
+    },
+    {
+      "repo": "Atish2007/gta6-tequila-coop",
+      "reason": "thin (substance 20)",
+      "auto": true,
+      "seenAt": "2026-12-30",
+      "pushedAt": "2026-12-30T06:53:29Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -15206,11 +15268,11 @@
       "pushedAt": "2026-12-25T23:44:56Z"
     },
     {
-      "repo": "gitlab.com/git-fed/Pokemon-GTA-5",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "repo": "gitlab.com/c0d1ngf1eber/bbc-continued",
+      "reason": "thin (substance 0)",
       "auto": true,
       "seenAt": "2026-12-30",
-      "pushedAt": "2026-12-30T01:22:22.714Z"
+      "pushedAt": "2026-12-30T04:12:19.622Z"
     }
   ],
   "changes": [
@@ -15976,12 +16038,33 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-30T03:58:21.993Z",
-    "lastSummary": "16 refreshed, 0 READMEs changed, 154 new candidates, 46 flagged.",
-    "lastDmcaCheck": "2026-12-30T03:58:21.993Z",
+    "lastRun": "2026-12-30T07:12:23.994Z",
+    "lastSummary": "16 refreshed, 1 READMEs changed, 154 new candidates, 48 flagged.",
+    "lastDmcaCheck": "2026-12-30T07:12:23.994Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 PC Requirements: What’s Official and What’s a Guess",
+      "outlet": "Digital Boom",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByZkVycWJ6Z3pIX2RISmR1ek84OVlkbENycTRLcmJhMEZ0V3lVbHdTUVpRSjFaR2E2ZkVXSTgxTEE0eVd1MmZJd2RjNm9VYjFyS0ZDOGF0Rnh0M01XODlNeUducU9FQ3l6NTVJNTVB?oc=5",
+      "date": "2026-12-30T07:06:13.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "VIModLoader Brings PC Mods to GTA 6 on PS5",
+      "outlet": "hi-Tech.ua",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0NC1DaGFycThreGZuVEpZSXk0U2R2Rl9lVzVkUW54OXZvTEFZM05TWkQ4emhoN19jZVBJSlF3ajZRSGtWZC02U2ZrckNDY3l6dXdSNWU4VXd3SzBOVjgzN2Nkd3JEaVZCdEpFRmV5SW1yVDA?oc=5",
+      "date": "2026-12-30T05:12:53.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 PC Release Date: What’s Confirmed and What’s a Guess",
+      "outlet": "Digital Boom",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xMG1nZUUxV2J5Z3VtbXdZdVpzTHdZUzF4d1VNV3N4UTlUaDh6ZFBncW1uMklDQjd2X2xJT1h0SVByUGpiOEg4NU11RjJMOWhkRTA5SzhUX0JYTm9KMmUteTlDUGg?oc=5",
+      "date": "2026-12-30T04:18:16.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 Mod Swallows Hotels Before Rockstar's PC Port Arrives",
       "outlet": "NewsBreak: Local News & Alerts",
@@ -16008,6 +16091,13 @@
       "outlet": "Dailyhunt",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLXRJTmxXRWhxaElJRDVEUmJBTDdQYW9lYWJPN0hSMzA0R1QxRkRMblpEZWpVTGt6YnMyaXlaREJ1R3RSZzduNFdQM0c0Y19sS2N0LW9uc283LTIxN2VoM2tNZExkdkdTLWN1ZldCeDhsaEViZ3dRaDY3TEwwbDVQeGtRMFpqb1RDS0hfSTR3bGVmOWZPZVl4SlJHeUNDWVlLS1FfRnJjWEJ3RU9MYTdGUE5zelFqMngyR3dNblhVbEROb1c0bnJQVENDYV9Hc1VCZjE5TXpUaG94TW9pWjdDanhzaVc1RVE3TkVxUHYxVHY4cFk?oc=5",
       "date": "2026-12-29T17:56:41.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "GTA 6 Online: What Take-Two’s SixM Trademark Filing Reveals",
+      "outlet": "space4games",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10RzNVcGN3YWVXVlp5b2xGbHdwTnlaR3JJR2x4eGlRTWV6MWw4SXE0TWV1R3FkNkVHbWo4b0F6dEJIZXdnNnRTc1BJMF9XM2lUWHgyRXNGTjlQOFAyWG9WTnNCd0xXWTg2U0pjc1c5QzFBRnFfRHlCTEVMMA?oc=5",
+      "date": "2026-12-29T16:34:06.000Z",
       "via": "Google News"
     },
     {
@@ -16081,13 +16171,6 @@
       "via": "Google News"
     },
     {
-      "title": "GTA 6 PC Release Date: What’s Confirmed and What’s a Guess",
-      "outlet": "Digital Boom",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xMG1nZUUxV2J5Z3VtbXdZdVpzTHdZUzF4d1VNV3N4UTlUaDh6ZFBncW1uMklDQjd2X2xJT1h0SVByUGpiOEg4NU11RjJMOWhkRTA5SzhUX0JYTm9KMmUteTlDUGg?oc=5",
-      "date": "2026-12-29T12:37:17.000Z",
-      "via": "Google News"
-    },
-    {
       "title": "GTA 6 update leak reveals players can finally adjust vignette filters",
       "outlet": "Dot Esports",
       "link": "https://dotesports.com/gta/news/gta-6-update-leak-datamine-vignette-filter-settings",
@@ -16139,7 +16222,7 @@
     {
       "title": "GTA 6 update leak reveals two new features",
       "outlet": "The Independent on MSN",
-      "link": "https://www.msn.com/en-us/gaming/pc-games/gta-6-update-leak-reveals-two-new-features/ar-AA2ky5md",
+      "link": "https://www.msn.com/en-us/news/other/gta-6-update-leak-reveals-two-new-features/ar-AA2ky5md",
       "date": "2026-12-29T07:29:24.000Z",
       "via": "Bing News"
     },
@@ -16169,27 +16252,6 @@
       "outlet": "Gizmochina",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM1dkb19IbldxbnVKMm45d2VsbDc2MDduc0JwTndDRngxWmlHTWJMNEpMMURSTXZ5bHlkOTEtbkVrNF9nb1paNU0zTGxzSUM4MGdGWm43eFRkeGhCWTFOZTY2cGp6Q256SGh4Mk9UcF9EQkNTT0s3c3V6R1dnemlYczE4NkpMWThLZVBSVkFpMHM1dE5yMU5SYURCZGF0ZktPOERqX1p4dGpuXzdic3h1MkFjMzZZRHR1MlVReU5FazkzTENJNDhHeXU0aHJHX2piRWNnbkZFSWtmcm8?oc=5",
       "date": "2026-12-28T23:43:53.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 PC Ports Pressure Rockstar to Accelerate Its Release",
-      "outlet": "Peradaban.id",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrUkJtVHc4eElwNGdjcUhxSzVSa1V3SVY4YXJVUjFBRFNjMkpkWlBTN1lWd2ZZR0htam14a0lFa09PdmhZMTFWNy0wTnhINGFlSzZ4emkxeXhBaXBVMFE?oc=5",
-      "date": "2026-12-28T22:42:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Unofficial GTA 6 Ports Could Accelerate PC Release",
-      "outlet": "Limapagi",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQV3lxTkVmVTNZTEtNemN4QUNMeFZOY3F2dU9DRzlpOHpBdEFQWEd5dWNzbFZnd1o0YmUzTHk4cm5DeUkyc2YzRUFaVE1OUWIxTU0tMTlSZVlIZGhha2hvQldxVGw?oc=5",
-      "date": "2026-12-28T22:40:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Unofficial GTA 6 PC Ports Pressure Rockstar Ahead of 2027",
-      "outlet": "cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43OFFfeHlmSW5ZQ1VaR2xqZ3ZNX3ExRDJOZVlwdkNRVmo3bkxjWU96RXFCVDlDOHBMdk5TbjJDUzdlWk55THFfVGNfT0w0bHgzaXlRTEhsVmVBRkZJSDVTMw?oc=5",
-      "date": "2026-12-28T22:37:00.000Z",
       "via": "Google News"
     }
   ],
