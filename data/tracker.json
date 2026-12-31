@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T07:15:16.234Z",
+  "updated": "2026-12-31T09:54:43.844Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -3651,7 +3651,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1429,
+        "stars": 1430,
         "pushedAt": "2026-12-29T11:24:21Z"
       }
     },
@@ -4366,7 +4366,7 @@
       "language": "HLSL",
       "stars": 70,
       "createdAt": "2026-12-03T01:14:34Z",
-      "pushedAt": "2026-12-31T00:00:43Z",
+      "pushedAt": "2026-12-31T09:16:52Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -4572,7 +4572,7 @@
       "id": "auto-clone-networks",
       "pattern": "Networks of cloned repos",
       "label": "",
-      "count": 604,
+      "count": 639,
       "reason": "Installer lures and re-uploads sharing a name or description across several repos. Flagged automatically by the scout.",
       "members": [
         "FREE-GTA6-LOADING/.github",
@@ -14029,13 +14029,6 @@
       "pushedAt": "2026-12-24T04:27:36Z"
     },
     {
-      "repo": "aimuka/gta6-pc-port-tracker",
-      "reason": "thin (substance 34)",
-      "auto": true,
-      "seenAt": "2026-12-24",
-      "pushedAt": "2026-12-24T06:52:08Z"
-    },
-    {
       "repo": "zxeno8/vanta-cpp",
       "reason": "no real README",
       "auto": true,
@@ -15536,11 +15529,6 @@
     {
       "date": "2026-12-31",
       "kind": "new",
-      "text": "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 46)."
-    },
-    {
-      "date": "2026-12-31",
-      "kind": "new",
       "text": "Scout spotted 0x000NULL/vicehook (possible effort, substance 42)."
     },
     {
@@ -15587,6 +15575,11 @@
       "date": "2026-12-31",
       "kind": "new",
       "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "new",
+      "text": "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 35)."
     },
     {
       "date": "2026-12-31",
@@ -15666,6 +15659,11 @@
     {
       "date": "2026-12-31",
       "kind": "new",
+      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "new",
       "text": "Scout spotted CaullenOmdahl/axion-fluxer-bot (possible effort, substance 98)."
     },
     {
@@ -15687,11 +15685,6 @@
       "date": "2026-12-31",
       "kind": "new",
       "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 92)."
-    },
-    {
-      "date": "2026-12-31",
-      "kind": "new",
-      "text": "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83)."
     },
     {
       "date": "2026-12-31",
@@ -15786,7 +15779,7 @@
     {
       "date": "2026-12-31",
       "kind": "new",
-      "text": "Scout spotted Rnbonnie/UPP (possible effort, substance 59)."
+      "text": "Scout spotted Rnbonnie/UPP (possible effort, substance 50)."
     },
     {
       "date": "2026-12-31",
@@ -16303,12 +16296,19 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-31T07:15:16.234Z",
-    "lastSummary": "16 refreshed, 1 READMEs changed, 161 new candidates, 39 flagged.",
-    "lastDmcaCheck": "2026-12-31T07:15:16.234Z",
+    "lastRun": "2026-12-31T09:54:43.844Z",
+    "lastSummary": "16 refreshed, 0 READMEs changed, 162 new candidates, 35 flagged.",
+    "lastDmcaCheck": "2026-12-31T09:54:43.844Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA VI on PC: Tequila 1.0.0's PS5 Pro Ray Tracing costs the RTX 4090 just 2 FPS on Ocean Drive",
+      "outlet": "Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWVc1ZTEtYVprZjFJclhQbThHb2s0RUtBUVVYd216bFdUbGtKTUQ2Vl81akhtOGliaVcwMldkRGUzTF83NVJHOHU3a1JGRjZkcHpjVlNySVNVQ3hMYnkwLVlMNDZGbnlfRXZ6ZTFpanJ4QmpwN25oNEE1aXViT2RRQkpsUk1QYzBCeHdQNW1HWHBGMUpUUmpxMFp3TWd0X1hKS3MzVXBsUlVRN3lLV1BOQzdwdVVQaFgxaFdfclByQi1jQ2VkQXZZR1hzZG00MmVqWS03Xw?oc=5",
+      "date": "2026-12-31T09:12:00.000Z",
+      "via": "Google News"
+    },
     {
       "title": "Vodka Continued's GTA VI PC port has received updates v1.1.5 and v1.1.6 Beta 1.",
       "outlet": "GameGPU",
@@ -16511,13 +16511,6 @@
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWGhZUVpnbzk5NzVBRU9EVl9aUDNWRmsyLUk5M2RXU3N4ZDJyMHZVQWI5YVhsai04dUhfQWtmbnRhcFNJSXZ2ZGh6YmJQUjFELTV4TjBNZVRKc0tOb0ZxbUNGWXNCLTZRMXZELWtjMWtFWWJRd3FvX2lHMThJUzI4U3VITXFTWFZqLUNN?oc=5",
       "date": "2026-12-29T20:26:00.000Z",
       "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Update Leak: Hidden Graphics Setting Could Fix One of the Most Hated Effects, but Rockstar Is Silent",
-      "outlet": "International Business Times AU",
-      "link": "https://www.ibtimes.com.au/gta-6-hidden-settings-reduce-vignetting-yellow-filter-1882283",
-      "date": "2026-12-29T19:35:00.000Z",
-      "via": "Bing News"
     }
   ],
   "dmca": [
