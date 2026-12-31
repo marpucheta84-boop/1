@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:51:43.626Z",
+  "updated": "2026-12-31T21:43:11.757Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -1875,7 +1875,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1796,
+        "stars": 1798,
         "forks": 114,
         "openIssues": 55,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -2656,7 +2656,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
         "pushedAt": "2026-12-31T17:29:10Z",
-        "commits7d": 21,
+        "commits7d": 20,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -3579,7 +3579,7 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 232,
+        "stars": 233,
         "pushedAt": "2026-12-30T12:56:13Z"
       }
     },
@@ -3661,7 +3661,7 @@
       "kind": "Asset explorer",
       "desc": "Read-only Python toolkit: browse your packages and extract textures, audio, video and shaders.",
       "stats": {
-        "stars": 30,
+        "stars": 31,
         "pushedAt": "2026-12-16T00:49:16Z"
       }
     },
@@ -3934,7 +3934,7 @@
       "name": "openrage",
       "description": "OpenRage Cross platform App & Cli for GTA VI, GTA V, GTA V Enhanced, RDR 2",
       "language": "Rust",
-      "stars": 67,
+      "stars": 68,
       "createdAt": "2026-11-23T00:25:30Z",
       "pushedAt": "2026-12-08T05:12:13Z",
       "defaultBranch": "main",
@@ -4366,7 +4366,7 @@
       "language": "HLSL",
       "stars": 70,
       "createdAt": "2026-12-03T01:14:34Z",
-      "pushedAt": "2026-12-31T18:08:18Z",
+      "pushedAt": "2026-12-31T20:56:51Z",
       "defaultBranch": "main",
       "sources": [
         "GitHub search"
@@ -15581,6 +15581,27 @@
       "pushedAt": "2026-12-27T06:55:24Z"
     },
     {
+      "repo": "StreetTigerEngine/street-tiger-retro",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-31",
+      "pushedAt": "2026-12-31T21:37:37Z"
+    },
+    {
+      "repo": "smm2recomp/smm2recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2026-12-31",
+      "pushedAt": "2026-12-27T12:06:18Z"
+    },
+    {
+      "repo": "SirReborn/leonida-outfitters",
+      "reason": "thin (substance 5)",
+      "auto": true,
+      "seenAt": "2026-12-31",
+      "pushedAt": "2026-12-31T20:37:29Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -15607,17 +15628,17 @@
     {
       "date": "2026-12-31",
       "kind": "new",
+      "text": "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 35)."
+    },
+    {
+      "date": "2026-12-31",
+      "kind": "new",
       "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 76)."
     },
     {
       "date": "2026-12-31",
       "kind": "new",
       "text": "Scout spotted cheese123113/gta6-replay-mod (possible effort, substance 37)."
-    },
-    {
-      "date": "2026-12-31",
-      "kind": "new",
-      "text": "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 35)."
     },
     {
       "date": "2026-12-31",
@@ -15712,7 +15733,7 @@
     {
       "date": "2026-12-31",
       "kind": "new",
-      "text": "Scout spotted exefer/tequila-runner (possible effort, substance 60)."
+      "text": "Scout spotted exefer/tequila-runner (possible effort, substance 61)."
     },
     {
       "date": "2026-12-31",
@@ -16359,12 +16380,19 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-31T18:51:43.626Z",
-    "lastSummary": "16 refreshed, 1 READMEs changed, 170 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2026-12-31T18:51:43.626Z",
+    "lastRun": "2026-12-31T21:43:11.757Z",
+    "lastSummary": "16 refreshed, 0 READMEs changed, 170 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2026-12-31T21:43:11.757Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 Dataminer Says Rockstar Reduced Relationship Points",
+      "outlet": "BeritaJejaring.co.id",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Eb0NBWG53aFN4ZDNwclZ6ck9TRFE1ZVNaM2ZfUHpZTFZwbWtLcjc3MDZVQ3QwcDZia0VoVmJaRFJpelFpZnloNHZCaEJkMF9mMW42aGJRdGY1ZzNraGtJZ1JpbHpfN3U5cjVkYU1WNmVfUQ?oc=5",
+      "date": "2026-12-31T20:31:00.000Z",
+      "via": "Google News"
+    },
     {
       "title": "Grand Theft Auto 6 PC Path Tracing Mod Version 0.4.1 Released",
       "outlet": "DSOGaming",
@@ -16398,6 +16426,13 @@
       "outlet": "https://vr.org/",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBPeGNrUGEyVGc5Sm1wQl82c291Wk1zaFhkcW1xQjEzRWM5anVpRW9PbXRoTWNVRU04ZnJZ?oc=5",
       "date": "2026-12-31T08:34:31.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "Take-Two Interactive Hints at GTA 6 PC Release in GitHub Takedown Notice",
+      "outlet": "TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOW5NSlRDUGI4emt4MkN4Q19WMmxQd2FJZ3dXZWg3WkMyemhCT3VuWW40b3I2OHl0ZV95eE9nWGFnelpYS0pRS2ozMkp3Z29aVUFHWHBzd0Z1bkdtaC1GcDRzaHhQRGlRbFBRcHA3MHN6alVfYWdyU2lISXZFYUtFRjQ3Yk4yQ280MUVJNVh0bDIza3JQcDNEd2hkZUZjUE0?oc=5",
+      "date": "2026-12-31T08:04:57.000Z",
       "via": "Google News"
     },
     {
@@ -16559,20 +16594,6 @@
       "outlet": "TechJuice",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTFU3VmZVeUFwdmdPc0xzQURCZ2dvc2d5RVYzNE9YdklWTDQyNUJoX2ZKMTZYU2Z0QzJkRTJqTTZMSFFDMlM0WjhDNmhTRjlfbVBVdUNvSzdUekRVY3ZqUkxvbVRuTW1ydTJ5NHlPWVRHUFh2LWdDRm0xb3pmN0QxRF96bHFVSHU4Q05tcVQxemdJYXhuVDY4cTJOYlpwQ1NvY3ZYM0VR?oc=5",
       "date": "2026-12-30T09:53:11.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "New GTA 6 Leak Reveals the Story Length & Total Number of Missions",
-      "outlet": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON0xjOVUtZFlpaFZ3V0xRdDhpaHpDcmR0OWl5dlFoa2FSVmRGMlc3blJYQXNKdnkxNXJFZHM4aXRXeWF3Y2xwWTZXdnNKRFd1Q0RYUHlwbXpkRGJrQXowc0J3ckNDc0FaTUhwZ2ZmMGtRT3pxeGV6NlZjSzVadGJHeF85NU4zVE53OUN1T04wSDUxVUpw?oc=5",
-      "date": "2026-12-30T09:14:11.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 New Leak Reveals Trailer 2 Strip Club! What’s Cyberleek’s Next Move?",
-      "outlet": "TechJuice",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRF9EQ3lLbGpfWTRiSGQ0WFhZYlRIWm5BSDlmbFAwMzI2VGx1cWFnSVZjWDR2TGg0aXRTc05paXNhZURvcXRFcExzbUt3OXFCSlR1UGUxV3luOU1FVlBSX2ZzSUUzVUFFNWd5LVBYemMtR2FQMXZ2Uko3VlVteER0djVtV3NFcGRJN1J0V2tNMmFXSl9nZjF0eGRzcEs?oc=5",
-      "date": "2026-12-30T09:06:57.000Z",
       "via": "Google News"
     }
   ],
