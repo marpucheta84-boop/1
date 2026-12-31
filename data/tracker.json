@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:01:41.241Z",
+  "updated": "2026-12-31T03:57:46.688Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -2656,7 +2656,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
         "pushedAt": "2026-12-30T23:59:06Z",
-        "commits7d": 21,
+        "commits7d": 20,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -3651,7 +3651,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1426,
+        "stars": 1427,
         "pushedAt": "2026-12-29T11:24:21Z"
       }
     },
@@ -3934,7 +3934,7 @@
       "name": "openrage",
       "description": "OpenRage Cross platform App & Cli for GTA VI, GTA V, GTA V Enhanced, RDR 2",
       "language": "Rust",
-      "stars": 65,
+      "stars": 66,
       "createdAt": "2026-11-23T00:25:30Z",
       "pushedAt": "2026-12-08T05:12:13Z",
       "defaultBranch": "main",
@@ -4572,7 +4572,7 @@
       "id": "auto-clone-networks",
       "pattern": "Networks of cloned repos",
       "label": "",
-      "count": 526,
+      "count": 565,
       "reason": "Installer lures and re-uploads sharing a name or description across several repos. Flagged automatically by the scout.",
       "members": [
         "FREE-GTA6-LOADING/.github",
@@ -15504,6 +15504,13 @@
       "pushedAt": "2026-12-30T20:07:02Z"
     },
     {
+      "repo": "Kompetankedi/gta6-port-cleaner",
+      "reason": "thin (substance 22)",
+      "auto": true,
+      "seenAt": "2026-12-31",
+      "pushedAt": "2026-12-31T02:14:38Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -15660,7 +15667,7 @@
     {
       "date": "2026-12-31",
       "kind": "new",
-      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 93)."
+      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 92)."
     },
     {
       "date": "2026-12-31",
@@ -16282,9 +16289,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2026-12-31T01:01:41.241Z",
-    "lastSummary": "16 refreshed, 1 READMEs changed, 162 new candidates, 26 flagged.",
-    "lastDmcaCheck": "2026-12-31T01:01:41.241Z",
+    "lastRun": "2026-12-31T03:57:46.688Z",
+    "lastSummary": "16 refreshed, 0 READMEs changed, 162 new candidates, 39 flagged.",
+    "lastDmcaCheck": "2026-12-31T03:57:46.688Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
