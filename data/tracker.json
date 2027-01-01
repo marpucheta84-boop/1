@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:58:25.105Z",
+  "updated": "2027-01-01T07:16:49.874Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -1875,7 +1875,7 @@
         "drycheetah84/TomBox"
       ],
       "stats": {
-        "stars": 1798,
+        "stars": 1797,
         "forks": 114,
         "openIssues": 55,
         "createdAt": "2026-11-21T08:08:39Z",
@@ -3144,7 +3144,7 @@
         "forks": 2,
         "openIssues": 1,
         "createdAt": "2026-11-23T02:45:46Z",
-        "pushedAt": "2026-12-26T17:30:55Z",
+        "pushedAt": "2027-01-01T06:09:15Z",
         "commits7d": 1,
         "archived": false,
         "missing": false
@@ -3579,7 +3579,7 @@
       "kind": "Asset extractor",
       "desc": "CLI and desktop app: models to glTF, textures and map data from your own install.",
       "stats": {
-        "stars": 234,
+        "stars": 235,
         "pushedAt": "2026-12-30T12:56:13Z"
       }
     },
@@ -3651,7 +3651,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1437,
+        "stars": 1439,
         "pushedAt": "2026-12-31T16:03:15Z"
       }
     },
@@ -3934,7 +3934,7 @@
       "name": "openrage",
       "description": "OpenRage Cross platform App & Cli for GTA VI, GTA V, GTA V Enhanced, RDR 2",
       "language": "Rust",
-      "stars": 68,
+      "stars": 69,
       "createdAt": "2026-11-23T00:25:30Z",
       "pushedAt": "2027-01-01T01:06:49Z",
       "defaultBranch": "main",
@@ -15616,6 +15616,27 @@
       "pushedAt": "2027-01-01T02:26:49Z"
     },
     {
+      "repo": "LotteWS/Xbox-Save-Transfer",
+      "reason": "thin (substance 10)",
+      "auto": true,
+      "seenAt": "2027-01-01",
+      "pushedAt": "2027-01-01T06:31:51Z"
+    },
+    {
+      "repo": "DeepDesp/DeviceBatteryMonitor",
+      "reason": "thin (substance 28)",
+      "auto": true,
+      "seenAt": "2027-01-01",
+      "pushedAt": "2027-01-01T05:59:06Z"
+    },
+    {
+      "repo": "aimuka/gta6-pc-port-tracker",
+      "reason": "thin (substance 34)",
+      "auto": true,
+      "seenAt": "2027-01-01",
+      "pushedAt": "2026-12-31T20:17:16Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -15627,12 +15648,17 @@
     {
       "date": "2027-01-01",
       "kind": "new",
-      "text": "Scout spotted Pooldead666/Eloise-ancien (possible effort, substance 68)."
+      "text": "Scout spotted NotHGM/save-garage (possible effort, substance 42)."
     },
     {
       "date": "2027-01-01",
       "kind": "new",
-      "text": "Scout spotted vankata7pisaka/upgrade-gta-launcher (possible effort, substance 42)."
+      "text": "Scout spotted xXxStronicxXx/gta6-companion (possible effort, substance 56)."
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "new",
+      "text": "Scout spotted Pooldead666/Eloise-ancien (possible effort, substance 68)."
     },
     {
       "date": "2027-01-01",
@@ -15643,11 +15669,6 @@
       "date": "2027-01-01",
       "kind": "new",
       "text": "Scout spotted ggplaylab/gta6-pc-port-tracker (possible effort, substance 44)."
-    },
-    {
-      "date": "2027-01-01",
-      "kind": "new",
-      "text": "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 35)."
     },
     {
       "date": "2027-01-01",
@@ -15672,7 +15693,7 @@
     {
       "date": "2027-01-01",
       "kind": "new",
-      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 88)."
+      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 87)."
     },
     {
       "date": "2027-01-01",
@@ -15752,12 +15773,12 @@
     {
       "date": "2027-01-01",
       "kind": "new",
-      "text": "Scout spotted exefer/tequila-runner (possible effort, substance 61)."
+      "text": "Scout spotted CaullenOmdahl/axion-fluxer-bot (possible effort, substance 92)."
     },
     {
       "date": "2027-01-01",
       "kind": "new",
-      "text": "Scout spotted CaullenOmdahl/axion-fluxer-bot (possible effort, substance 92)."
+      "text": "Scout spotted exefer/tequila-runner (possible effort, substance 61)."
     },
     {
       "date": "2027-01-01",
@@ -16402,9 +16423,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2027-01-01T03:58:25.105Z",
-    "lastSummary": "16 refreshed, 0 READMEs changed, 167 new candidates, 0 flagged, 2 errors.",
-    "lastDmcaCheck": "2027-01-01T03:58:25.105Z",
+    "lastRun": "2027-01-01T07:16:49.874Z",
+    "lastSummary": "16 refreshed, 0 READMEs changed, 164 new candidates, 0 flagged.",
+    "lastDmcaCheck": "2027-01-01T07:16:49.874Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
