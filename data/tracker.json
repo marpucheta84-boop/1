@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:12:13.354Z",
+  "updated": "2027-01-01T03:58:25.105Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -2656,7 +2656,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
         "pushedAt": "2026-12-31T23:52:28Z",
-        "commits7d": 21,
+        "commits7d": 20,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -3651,7 +3651,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1435,
+        "stars": 1437,
         "pushedAt": "2026-12-31T16:03:15Z"
       }
     },
@@ -12567,13 +12567,6 @@
       "pushedAt": "2026-12-16T19:49:00Z"
     },
     {
-      "repo": "outlawgaming-ctrl/RUSTAnaconda",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-17",
-      "pushedAt": "2026-12-11T10:52:30Z"
-    },
-    {
       "repo": "funkyraptorzz/funk-larp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -12906,13 +12899,6 @@
       "auto": true,
       "seenAt": "2026-12-19",
       "pushedAt": "2026-12-13T18:10:02Z"
-    },
-    {
-      "repo": "jokinclown1/gta6-vr-mod",
-      "reason": "thin (substance 11)",
-      "auto": true,
-      "seenAt": "2026-12-19",
-      "pushedAt": "2026-12-18T22:40:10Z"
     },
     {
       "repo": "UniteArrowChaos/GTA6-Vice-City-PC-Research",
@@ -15602,6 +15588,34 @@
       "pushedAt": "2026-12-29T19:33:48Z"
     },
     {
+      "repo": "fixafail/portwatch-public",
+      "reason": "thin (substance 33)",
+      "auto": true,
+      "seenAt": "2027-01-01",
+      "pushedAt": "2027-01-01T01:40:25Z"
+    },
+    {
+      "repo": "jokinclown1/gta6-vr-mod",
+      "reason": "thin (substance 21)",
+      "auto": true,
+      "seenAt": "2027-01-01",
+      "pushedAt": "2027-01-01T01:18:21Z"
+    },
+    {
+      "repo": "ST-ZHAO54/pocketdeck-x",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2027-01-01",
+      "pushedAt": "2027-01-01T03:34:44Z"
+    },
+    {
+      "repo": "outlawgaming-ctrl/RUSTAnaconda",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2027-01-01",
+      "pushedAt": "2027-01-01T02:26:49Z"
+    },
+    {
       "repo": "DinosaurPlanetRecomp/dino-recomp",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -15613,7 +15627,12 @@
     {
       "date": "2027-01-01",
       "kind": "new",
-      "text": "Scout spotted Marlon2D/Executavel-gta-6-Brasil-Play-v1.0.0 (possible effort, substance 62)."
+      "text": "Scout spotted Pooldead666/Eloise-ancien (possible effort, substance 68)."
+    },
+    {
+      "date": "2027-01-01",
+      "kind": "new",
+      "text": "Scout spotted vankata7pisaka/upgrade-gta-launcher (possible effort, substance 42)."
     },
     {
       "date": "2027-01-01",
@@ -15633,7 +15652,7 @@
     {
       "date": "2027-01-01",
       "kind": "new",
-      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 76)."
+      "text": "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 75)."
     },
     {
       "date": "2027-01-01",
@@ -15653,7 +15672,7 @@
     {
       "date": "2027-01-01",
       "kind": "new",
-      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 91)."
+      "text": "Scout spotted MrcVnz/morelarpvnz-amd (possible effort, substance 88)."
     },
     {
       "date": "2027-01-01",
@@ -15874,11 +15893,6 @@
       "date": "2027-01-01",
       "kind": "new",
       "text": "Scout spotted x6j1ZiqfbxA3u12HVk/Project-Americas (possible effort, substance 60)."
-    },
-    {
-      "date": "2027-01-01",
-      "kind": "new",
-      "text": "Scout spotted barnabe-jouanard/xodus-windows-import (possible effort, substance 50)."
     },
     {
       "date": "2027-01-01",
@@ -16388,9 +16402,9 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2027-01-01T01:12:13.354Z",
-    "lastSummary": "16 refreshed, 1 READMEs changed, 170 new candidates, 0 flagged.",
-    "lastDmcaCheck": "2027-01-01T01:12:13.354Z",
+    "lastRun": "2027-01-01T03:58:25.105Z",
+    "lastSummary": "16 refreshed, 0 READMEs changed, 167 new candidates, 0 flagged, 2 errors.",
+    "lastDmcaCheck": "2027-01-01T03:58:25.105Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
