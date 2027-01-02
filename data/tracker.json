@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T01:01:59.085Z",
+  "updated": "2027-01-02T03:52:40.040Z",
   "site": {
     "title": "PortWatch VI",
     "heroImage": "assets/img/hero-miami.jpg"
@@ -2656,7 +2656,7 @@
         "openIssues": 1,
         "createdAt": "2026-11-20T22:59:15Z",
         "pushedAt": "2027-01-02T00:04:56Z",
-        "commits7d": 20,
+        "commits7d": 19,
         "archived": false,
         "missing": false,
         "missingStatus": 404
@@ -3651,7 +3651,7 @@
       "kind": "Curated list",
       "desc": "Running list of open-source GTA VI reverse-engineering tools and layers.",
       "stats": {
-        "stars": 1441,
+        "stars": 1445,
         "pushedAt": "2027-01-01T19:33:46Z"
       }
     },
@@ -4572,7 +4572,7 @@
       "id": "auto-clone-networks",
       "pattern": "Networks of cloned repos",
       "label": "",
-      "count": 652,
+      "count": 653,
       "reason": "Installer lures and re-uploads sharing a name or description across several repos. Flagged automatically by the scout.",
       "members": [
         "FREE-GTA6-LOADING/.github",
@@ -14140,13 +14140,6 @@
       "pushedAt": "2026-12-21T01:46:55Z"
     },
     {
-      "repo": "Kalmarv/occam",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2026-12-26",
-      "pushedAt": "2026-12-21T23:16:01Z"
-    },
-    {
       "repo": "dbalsom/x86_microcode",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
@@ -15680,35 +15673,51 @@
       "pushedAt": "2027-01-01T21:23:32Z"
     },
     {
-      "repo": "DinosaurPlanetRecomp/dino-recomp",
-      "reason": "off-topic (not about GTA VI or Xbox Series)",
-      "auto": true,
-      "seenAt": "2027-01-02",
-      "pushedAt": "2026-12-25T23:44:56Z"
-    },
-    {
       "repo": "M374LX/alexvsbus",
       "reason": "off-topic (not about GTA VI or Xbox Series)",
       "auto": true,
       "seenAt": "2027-01-02",
       "pushedAt": "2026-12-29T23:50:41Z"
+    },
+    {
+      "repo": "NotHGM/save-garage",
+      "reason": "thin (substance 22)",
+      "auto": true,
+      "seenAt": "2027-01-02",
+      "pushedAt": "2027-01-02T01:10:52Z"
+    },
+    {
+      "repo": "Kalmarv/occam",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2027-01-02",
+      "pushedAt": "2027-01-02T03:07:59Z"
+    },
+    {
+      "repo": "byaydenrx/Slate",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2027-01-02",
+      "pushedAt": "2027-01-02T03:38:27Z"
+    },
+    {
+      "repo": "DinosaurPlanetRecomp/dino-recomp",
+      "reason": "off-topic (not about GTA VI or Xbox Series)",
+      "auto": true,
+      "seenAt": "2027-01-02",
+      "pushedAt": "2026-12-25T23:44:56Z"
     }
   ],
   "changes": [
     {
       "date": "2027-01-02",
       "kind": "new",
-      "text": "Scout spotted xXxStronicxXx/gta6-companion (possible effort, substance 56)."
+      "text": "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 54)."
     },
     {
       "date": "2027-01-02",
       "kind": "new",
       "text": "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39)."
-    },
-    {
-      "date": "2027-01-02",
-      "kind": "new",
-      "text": "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 51)."
     },
     {
       "date": "2027-01-02",
@@ -15928,6 +15937,11 @@
     {
       "date": "2027-01-02",
       "kind": "new",
+      "text": "Scout spotted BMCBL/WineGDK (possible effort, substance 55)."
+    },
+    {
+      "date": "2027-01-02",
+      "kind": "new",
       "text": "Scout spotted LinkLinLink/cnf-owned-addon (possible effort, substance 40)."
     },
     {
@@ -15973,12 +15987,12 @@
     {
       "date": "2027-01-02",
       "kind": "new",
-      "text": "Scout spotted Atlantic1929/LeonidaWalker (tool, substance 59)."
+      "text": "Scout spotted sir-lord-pizza/Rpf9-Browser (tool, substance 45)."
     },
     {
       "date": "2027-01-02",
       "kind": "new",
-      "text": "Scout spotted sir-lord-pizza/Rpf9-Browser (tool, substance 81)."
+      "text": "Scout spotted Atlantic1929/LeonidaWalker (tool, substance 59)."
     },
     {
       "date": "2027-01-02",
@@ -16481,12 +16495,26 @@
       "xbox series emulator"
     ],
     "x": "(\"gta 6\" OR \"gta vi\" OR gta6) (recomp OR emulator OR \"pc port\" OR scarlett) github.com -is:retweet",
-    "lastRun": "2027-01-02T01:01:59.085Z",
-    "lastSummary": "16 refreshed, 1 READMEs changed, 170 new candidates, 2 flagged.",
-    "lastDmcaCheck": "2027-01-02T01:01:59.085Z",
+    "lastRun": "2027-01-02T03:52:40.040Z",
+    "lastSummary": "16 refreshed, 0 READMEs changed, 170 new candidates, 1 flagged.",
+    "lastDmcaCheck": "2027-01-02T03:52:40.040Z",
     "lastEditorRun": "2026-11-26T09:13:40.493Z"
   },
   "headlines": [
+    {
+      "title": "GTA 6 Leaker Cyberleek Still Hasn't Been Caught",
+      "outlet": "GameRant",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NelZpYzFTSTRPNGZkclYxd2IxcmxYX1RsSTlqXzd4c0ZZRVBJdllUME1jNU1qdl9ocFlsS3hUcDNhWEcwbDRlWTlMdGlhZEpHSVNIMEJnUWFhRktwYzB0WXJ2U0J2U1k1Ul9ZcENR?oc=5",
+      "date": "2027-01-02T03:11:00.000Z",
+      "via": "Google News"
+    },
+    {
+      "title": "The developers of CNF v2 have released a version of the GTA 6 port for Windows and Linux with ray tracing and DualSense",
+      "outlet": "GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVTIxOTZ2RUVSdk1LU0NHTm5BTEUxZXl4cVM1VXlSWjJnQk5vUzl4SmRPc0RVNERKQ0k5R09YNWtSVTA1b25pYjFSVnhDNlFJc3psOVUtMnNNTm56RzgybThlNDQwSmZmbGFuUE8xRFZJRHctcG1UWGRnNUxLV0pjeDZhcnZQa0N5c1p2SEFtVENiMlg2OW9NcEM1ZFo0bFM1d3VyZGZ0TWNaMXhaLTRmZHRGZENoQWRJWUNJSm1LeXFvem1QdlE2dWhrQzJDRl91MWF3MQ?oc=5",
+      "date": "2027-01-02T02:48:37.000Z",
+      "via": "Google News"
+    },
     {
       "title": "GTA 6 on PC: Unofficial Build and Performance Tests",
       "outlet": "KarloBag.eu",
@@ -16593,6 +16621,13 @@
       "via": "Google News"
     },
     {
+      "title": "GTA 6 Actor Sues Rockstar Games For Allegedly Using His Likeness",
+      "outlet": "SVG on MSN",
+      "link": "https://www.msn.com/en-us/news/other/gta-6-actor-sues-rockstar-games-for-allegedly-using-his-likeness/ar-AA2kKju1",
+      "date": "2026-12-31T15:00:00.000Z",
+      "via": "Bing News"
+    },
+    {
       "title": "Grand Theft Auto 6 PC Path Tracing Mod Version 0.4.1 Released",
       "outlet": "DSOGaming",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRGVDVjJfMlM0eUtmY1JHOWJPbllBYjBndVFRcnA4d1cxOUhvVjlwVmt2ekhZRDdJNE9nY2FEN1I4azI4LXY0QW4xNlB1RVJoX2xXYWhBX0puTUVUVXRqaWQ2Tld5RFhxN1R1RnZFY3lyWGp0bTBfdmtTQVR5SWJaVF9NaW9oYlFEZWs0bVQxX1VFNFdkMnVfZg?oc=5",
@@ -16674,27 +16709,6 @@
       "outlet": "Windows Forum",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMGRzbk1HVTJqN3NnSXlUU1hVb0dhbFJDOVVvWWFOVWk1WTZCTkJrdE9kcTZOSWVEVEdMSUx5MVZjNnlaODM2SHgxNkZ6Q2psSHJWck40cFFIck50SFZFcUFCaFZ3UGtNNkpKZkNYbVp2OG9zeGszOEVUcUxTSVZCRE9NeURqWE45QVVBUXVPTFR5MWxMaWo2X0VkLWkxZzV0Mjl0SU5PRlY3Y3ZtMmVRTjJFNVZ0Y1d2QnZiVg?oc=5",
       "date": "2026-12-30T22:37:35.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "My Wishlist of Features for the GTA 6 PC Version",
-      "outlet": "GameTyrant",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1VpcDl2T3NFZW1wU2FPRHlHcXQ4QnJPVUIzSE1Jb19IYmhvTTR4d291azgxbDJPbmd5M1d6SGpUZlZabjEzUFZuVTR6bTdFZFEzSjhTMExMYzQ2cUYtRjU3dFhPeEdndnh0MWl0Z0JxbFY1bXBrYXBCY2xlaW9obWtB?oc=5",
-      "date": "2026-12-30T22:00:00.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "GTA 6 Hacker Freed After 7-Year Term, Judge Warns",
-      "outlet": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbTQ2WDhzRUsxX3ZhdjBpWnhSQW9fdmFWbzB5X2VXTzFULVpyanoxSGVGZHFOX1I3WG1Kd3RmS3pxWk1jMkdDTHBnNTNIY1p4N0lIRzlITVBjMDVSRWhPLS12MHVvM2VTYWkzNERiN1kxRWQyTzl6Zi1vb3haYzNFX2QyVmZ1dVktN1BWd2tieFJPQQ?oc=5",
-      "date": "2026-12-30T19:15:54.000Z",
-      "via": "Google News"
-    },
-    {
-      "title": "Unofficial GTA 6 PC Ports Signal Interest, Not Sales; Copycat Downloads Risk Credential Theft",
-      "outlet": "Windows Forum",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSXVzLVdGbXVyLXY4dkszcGZ0Qnhlbk1RV2NxamhGVU0yMXZuT29KeTBuOUdNSzJjSjF6dm5uZ1ZNZmdTdU5meGVqUjN1dXg5c1Y3NzRnRjRreGdEczJCbmJrbWZ5MzRGS3FYUWNnbHBGTGhtczVqVGh3RnFHTGxfVnl5U0xtYUxwZTJlX2s2d1E0THhxMm5iS1JkcE13UWJxNi1ZdndPTDFjT1hkNnpKcDdydDRaMGExbkJsY0tpSFZhcHg4bWV0MQ?oc=5",
-      "date": "2026-12-30T18:38:51.000Z",
       "via": "Google News"
     }
   ],
